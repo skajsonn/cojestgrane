@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-11-28T22:22:20.285Z",
+ "generatedAt": "2026-11-29T12:41:06.969Z",
  "fullSyncAt": "2026-09-15T19:16:58.321Z",
  "user": "bombalson",
  "profileUrl": "https://letterboxd.com/bombalson/",
  "counts": {
-  "watched": 800,
-  "watchlist": 542
+  "watched": 801,
+  "watchlist": 541
  },
  "watched": [
   {
@@ -5607,6 +5607,13 @@
    "year": 2024,
    "rating10": 5,
    "norm": "deadpool wolverine"
+  },
+  {
+   "slug": "you-can-see-everything",
+   "title": "You Can See Everything",
+   "year": 2026,
+   "rating10": 9,
+   "norm": "you can see everything"
   }
  ],
  "watchlist": [
@@ -5669,12 +5676,6 @@
    "title": "Maborosi",
    "year": 1995,
    "norm": "maborosi"
-  },
-  {
-   "slug": "you-can-see-everything",
-   "title": "You Can See Everything",
-   "year": 2026,
-   "norm": "you can see everything"
   },
   {
    "slug": "kramer-vs-kramer",
@@ -8865,6 +8866,16 @@
  ],
  "recent": [
   {
+   "title": "You Can See Everything",
+   "year": 2026,
+   "slug": "you-can-see-everything",
+   "rating10": 9,
+   "watchedDate": "2026-11-29",
+   "rewatch": false,
+   "tmdbId": 1765072,
+   "review": null
+  },
+  {
    "title": "Deadpool & Wolverine",
    "year": 2024,
    "slug": "deadpool-wolverine",
@@ -9352,16 +9363,6 @@
    "watchedDate": "2026-08-18",
    "rewatch": true,
    "tmdbId": 1377044,
-   "review": null
-  },
-  {
-   "title": "Doctor Strange",
-   "year": 2016,
-   "slug": "doctor-strange-2016",
-   "rating10": 8,
-   "watchedDate": "2026-08-17",
-   "rewatch": false,
-   "tmdbId": 284052,
    "review": null
   }
  ]
