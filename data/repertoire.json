@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T12:38:01.550Z",
+ "generatedAt": "2026-11-29T22:21:06.149Z",
  "today": "2026-11-29",
  "cinemas": [
   {
@@ -142,16 +142,6 @@
    ],
    "showings": {
     "1065": {
-     "2026-11-29": [
-      {
-       "time": "14:10",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 12",
-       "booking": "https://tickets.cinema-city.pl/api/order/1835797?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "11:40",
@@ -278,16 +268,6 @@
      ]
     },
     "1069": {
-     "2026-11-29": [
-      {
-       "time": "14:50",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 8",
-       "booking": "https://tickets.cinema-city.pl/api/order/1835897?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "12:20",
@@ -422,16 +402,6 @@
      ]
     },
     "1075": {
-     "2026-11-29": [
-      {
-       "time": "13:30",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 3",
-       "booking": "https://tickets.cinema-city.pl/api/order/1835754?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "13:30",
@@ -526,16 +496,6 @@
      ]
     },
     "1079": {
-     "2026-11-29": [
-      {
-       "time": "17:00",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 11",
-       "booking": "https://tickets.cinema-city.pl/api/order/1842505?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "11:10",
@@ -819,6 +779,24 @@
        "soldOut": false
       },
       {
+       "time": "10:50",
+       "formats": [],
+       "lang": "dubbed",
+       "auditorium": "Sala 4",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846396?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "11:30",
+       "formats": [
+        "3d"
+       ],
+       "lang": "dubbed",
+       "auditorium": "Sala 2",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846391?lang=pl",
+       "soldOut": false
+      },
+      {
        "time": "12:20",
        "formats": [],
        "lang": "dubbed",
@@ -834,6 +812,14 @@
        "lang": "subbed",
        "auditorium": "Sala 1",
        "booking": "https://tickets.cinema-city.pl/api/order/1732685?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "14:10",
+       "formats": [],
+       "lang": "subbed",
+       "auditorium": "Sala 4",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846397?lang=pl",
        "soldOut": false
       },
       {
@@ -907,9 +893,37 @@
        "auditorium": "Sala 4",
        "booking": "https://tickets.cinema-city.pl/api/order/1844677?lang=pl",
        "soldOut": false
+      },
+      {
+       "time": "21:50",
+       "formats": [
+        "3d"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 2",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846393?lang=pl",
+       "soldOut": false
       }
      ],
      "2026-12-17": [
+      {
+       "time": "10:50",
+       "formats": [],
+       "lang": "dubbed",
+       "auditorium": "Sala 4",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846401?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "11:30",
+       "formats": [
+        "3d"
+       ],
+       "lang": "dubbed",
+       "auditorium": "Sala 2",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846409?lang=pl",
+       "soldOut": false
+      },
       {
        "time": "12:20",
        "formats": [],
@@ -926,6 +940,14 @@
        "lang": "subbed",
        "auditorium": "Sala 1",
        "booking": "https://tickets.cinema-city.pl/api/order/1732796?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "14:10",
+       "formats": [],
+       "lang": "subbed",
+       "auditorium": "Sala 4",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846406?lang=pl",
        "soldOut": false
       },
       {
@@ -983,9 +1005,37 @@
        "auditorium": "Sala 1",
        "booking": "https://tickets.cinema-city.pl/api/order/1732798?lang=pl",
        "soldOut": false
+      },
+      {
+       "time": "21:50",
+       "formats": [
+        "3d"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 2",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846412?lang=pl",
+       "soldOut": false
       }
      ],
      "2026-12-18": [
+      {
+       "time": "10:50",
+       "formats": [],
+       "lang": "dubbed",
+       "auditorium": "Sala 4",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846424?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "11:30",
+       "formats": [
+        "3d"
+       ],
+       "lang": "dubbed",
+       "auditorium": "Sala 2",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846418?lang=pl",
+       "soldOut": false
+      },
       {
        "time": "12:20",
        "formats": [],
@@ -1002,6 +1052,14 @@
        "lang": "subbed",
        "auditorium": "Sala 1",
        "booking": "https://tickets.cinema-city.pl/api/order/1732888?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "14:10",
+       "formats": [],
+       "lang": "subbed",
+       "auditorium": "Sala 4",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846427?lang=pl",
        "soldOut": false
       },
       {
@@ -1059,9 +1117,37 @@
        "auditorium": "Sala 1",
        "booking": "https://tickets.cinema-city.pl/api/order/1732907?lang=pl",
        "soldOut": false
+      },
+      {
+       "time": "21:50",
+       "formats": [
+        "3d"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 2",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846421?lang=pl",
+       "soldOut": false
       }
      ],
      "2026-12-19": [
+      {
+       "time": "10:50",
+       "formats": [],
+       "lang": "dubbed",
+       "auditorium": "Sala 4",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846425?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "11:30",
+       "formats": [
+        "3d"
+       ],
+       "lang": "dubbed",
+       "auditorium": "Sala 2",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846419?lang=pl",
+       "soldOut": false
+      },
       {
        "time": "12:20",
        "formats": [],
@@ -1078,6 +1164,14 @@
        "lang": "subbed",
        "auditorium": "Sala 1",
        "booking": "https://tickets.cinema-city.pl/api/order/1732936?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "14:10",
+       "formats": [],
+       "lang": "subbed",
+       "auditorium": "Sala 4",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846428?lang=pl",
        "soldOut": false
       },
       {
@@ -1135,9 +1229,37 @@
        "auditorium": "Sala 1",
        "booking": "https://tickets.cinema-city.pl/api/order/1732940?lang=pl",
        "soldOut": false
+      },
+      {
+       "time": "21:50",
+       "formats": [
+        "3d"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 2",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846422?lang=pl",
+       "soldOut": false
       }
      ],
      "2026-12-20": [
+      {
+       "time": "10:50",
+       "formats": [],
+       "lang": "dubbed",
+       "auditorium": "Sala 4",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846426?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "11:30",
+       "formats": [
+        "3d"
+       ],
+       "lang": "dubbed",
+       "auditorium": "Sala 2",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846420?lang=pl",
+       "soldOut": false
+      },
       {
        "time": "12:20",
        "formats": [],
@@ -1154,6 +1276,14 @@
        "lang": "subbed",
        "auditorium": "Sala 1",
        "booking": "https://tickets.cinema-city.pl/api/order/1732937?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "14:10",
+       "formats": [],
+       "lang": "subbed",
+       "auditorium": "Sala 4",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846429?lang=pl",
        "soldOut": false
       },
       {
@@ -1210,6 +1340,334 @@
        "lang": "subbed",
        "auditorium": "Sala 1",
        "booking": "https://tickets.cinema-city.pl/api/order/1732941?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "21:50",
+       "formats": [
+        "3d"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 2",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846423?lang=pl",
+       "soldOut": false
+      }
+     ],
+     "2026-12-21": [
+      {
+       "time": "10:20",
+       "formats": [
+        "laser-barco"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 1",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846286?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "11:50",
+       "formats": [
+        "3d"
+       ],
+       "lang": "dubbed",
+       "auditorium": "Sala 2",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846297?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "13:00",
+       "formats": [],
+       "lang": "dubbed",
+       "auditorium": "Sala 6",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846303?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "13:40",
+       "formats": [
+        "laser-barco"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 1",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846288?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "15:10",
+       "formats": [
+        "3d"
+       ],
+       "lang": "dubbed",
+       "auditorium": "Sala 2",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846298?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "16:20",
+       "formats": [],
+       "lang": "dubbed",
+       "auditorium": "Sala 6",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846304?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "17:00",
+       "formats": [
+        "laser-barco"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 1",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846289?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "18:30",
+       "formats": [
+        "3d"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 2",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846480?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "19:40",
+       "formats": [],
+       "lang": "dubbed",
+       "auditorium": "Sala 6",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846306?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "20:20",
+       "formats": [
+        "laser-barco"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 1",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846291?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "21:50",
+       "formats": [
+        "3d"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 2",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846482?lang=pl",
+       "soldOut": false
+      }
+     ],
+     "2026-12-22": [
+      {
+       "time": "10:20",
+       "formats": [
+        "laser-barco"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 1",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846316?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "11:50",
+       "formats": [
+        "3d"
+       ],
+       "lang": "dubbed",
+       "auditorium": "Sala 2",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846308?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "13:00",
+       "formats": [],
+       "lang": "dubbed",
+       "auditorium": "Sala 6",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846324?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "13:40",
+       "formats": [
+        "laser-barco"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 1",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846318?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "15:10",
+       "formats": [
+        "3d"
+       ],
+       "lang": "dubbed",
+       "auditorium": "Sala 2",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846310?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "16:20",
+       "formats": [],
+       "lang": "dubbed",
+       "auditorium": "Sala 6",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846326?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "17:00",
+       "formats": [
+        "laser-barco"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 1",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846320?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "18:30",
+       "formats": [
+        "3d"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 2",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846489?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "19:40",
+       "formats": [],
+       "lang": "dubbed",
+       "auditorium": "Sala 6",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846328?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "20:20",
+       "formats": [
+        "laser-barco"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 1",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846322?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "21:50",
+       "formats": [
+        "3d"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 2",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846490?lang=pl",
+       "soldOut": false
+      }
+     ],
+     "2026-12-23": [
+      {
+       "time": "10:20",
+       "formats": [
+        "laser-barco"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 1",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846317?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "11:50",
+       "formats": [
+        "3d"
+       ],
+       "lang": "dubbed",
+       "auditorium": "Sala 2",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846309?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "13:00",
+       "formats": [],
+       "lang": "dubbed",
+       "auditorium": "Sala 6",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846325?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "13:40",
+       "formats": [
+        "laser-barco"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 1",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846319?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "15:10",
+       "formats": [
+        "3d"
+       ],
+       "lang": "dubbed",
+       "auditorium": "Sala 2",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846311?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "16:20",
+       "formats": [],
+       "lang": "dubbed",
+       "auditorium": "Sala 6",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846327?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "17:00",
+       "formats": [
+        "laser-barco"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 1",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846321?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "18:30",
+       "formats": [
+        "3d"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 2",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846485?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "19:40",
+       "formats": [],
+       "lang": "dubbed",
+       "auditorium": "Sala 6",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846329?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "20:20",
+       "formats": [
+        "laser-barco"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 1",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846323?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "21:50",
+       "formats": [
+        "3d"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 2",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846487?lang=pl",
        "soldOut": false
       }
      ]
@@ -1628,6 +2086,318 @@
        "booking": "https://tickets.cinema-city.pl/api/order/1732833?lang=pl",
        "soldOut": false
       }
+     ],
+     "2026-12-21": [
+      {
+       "time": "10:20",
+       "formats": [
+        "laser-barco"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 1",
+       "booking": "https://tickets.cinema-city.pl/api/order/1845438?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "11:50",
+       "formats": [],
+       "lang": "dubbed",
+       "auditorium": "Sala 4",
+       "booking": "https://tickets.cinema-city.pl/api/order/1845500?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "13:00",
+       "formats": [],
+       "lang": "dubbed",
+       "auditorium": "Sala 2",
+       "booking": "https://tickets.cinema-city.pl/api/order/1845493?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "13:40",
+       "formats": [
+        "laser-barco"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 1",
+       "booking": "https://tickets.cinema-city.pl/api/order/1845440?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "15:10",
+       "formats": [
+        "3d"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 4",
+       "booking": "https://tickets.cinema-city.pl/api/order/1845506?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "16:20",
+       "formats": [],
+       "lang": "dubbed",
+       "auditorium": "Sala 2",
+       "booking": "https://tickets.cinema-city.pl/api/order/1845495?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "17:00",
+       "formats": [
+        "laser-barco"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 1",
+       "booking": "https://tickets.cinema-city.pl/api/order/1845441?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "18:30",
+       "formats": [
+        "3d"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 4",
+       "booking": "https://tickets.cinema-city.pl/api/order/1845508?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "19:40",
+       "formats": [],
+       "lang": "dubbed",
+       "auditorium": "Sala 2",
+       "booking": "https://tickets.cinema-city.pl/api/order/1845497?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "20:20",
+       "formats": [
+        "laser-barco"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 1",
+       "booking": "https://tickets.cinema-city.pl/api/order/1845467?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "21:50",
+       "formats": [
+        "3d"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 4",
+       "booking": "https://tickets.cinema-city.pl/api/order/1845533?lang=pl",
+       "soldOut": false
+      }
+     ],
+     "2026-12-22": [
+      {
+       "time": "10:20",
+       "formats": [
+        "laser-barco"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 1",
+       "booking": "https://tickets.cinema-city.pl/api/order/1845561?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "11:50",
+       "formats": [],
+       "lang": "dubbed",
+       "auditorium": "Sala 4",
+       "booking": "https://tickets.cinema-city.pl/api/order/1845575?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "13:00",
+       "formats": [],
+       "lang": "dubbed",
+       "auditorium": "Sala 2",
+       "booking": "https://tickets.cinema-city.pl/api/order/1845569?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "13:40",
+       "formats": [
+        "laser-barco"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 1",
+       "booking": "https://tickets.cinema-city.pl/api/order/1845563?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "15:10",
+       "formats": [
+        "3d"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 4",
+       "booking": "https://tickets.cinema-city.pl/api/order/1845555?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "16:20",
+       "formats": [],
+       "lang": "dubbed",
+       "auditorium": "Sala 2",
+       "booking": "https://tickets.cinema-city.pl/api/order/1845571?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "17:00",
+       "formats": [
+        "laser-barco"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 1",
+       "booking": "https://tickets.cinema-city.pl/api/order/1845565?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "18:30",
+       "formats": [
+        "3d"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 4",
+       "booking": "https://tickets.cinema-city.pl/api/order/1845557?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "19:40",
+       "formats": [],
+       "lang": "dubbed",
+       "auditorium": "Sala 2",
+       "booking": "https://tickets.cinema-city.pl/api/order/1845573?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "20:20",
+       "formats": [
+        "laser-barco"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 1",
+       "booking": "https://tickets.cinema-city.pl/api/order/1845567?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "21:50",
+       "formats": [
+        "3d"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 4",
+       "booking": "https://tickets.cinema-city.pl/api/order/1845559?lang=pl",
+       "soldOut": false
+      }
+     ],
+     "2026-12-23": [
+      {
+       "time": "10:20",
+       "formats": [
+        "laser-barco"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 1",
+       "booking": "https://tickets.cinema-city.pl/api/order/1845562?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "11:50",
+       "formats": [],
+       "lang": "dubbed",
+       "auditorium": "Sala 4",
+       "booking": "https://tickets.cinema-city.pl/api/order/1845576?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "13:00",
+       "formats": [],
+       "lang": "dubbed",
+       "auditorium": "Sala 2",
+       "booking": "https://tickets.cinema-city.pl/api/order/1845570?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "13:40",
+       "formats": [
+        "laser-barco"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 1",
+       "booking": "https://tickets.cinema-city.pl/api/order/1845564?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "15:10",
+       "formats": [
+        "3d"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 4",
+       "booking": "https://tickets.cinema-city.pl/api/order/1845556?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "16:20",
+       "formats": [],
+       "lang": "dubbed",
+       "auditorium": "Sala 2",
+       "booking": "https://tickets.cinema-city.pl/api/order/1845572?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "17:00",
+       "formats": [
+        "laser-barco"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 1",
+       "booking": "https://tickets.cinema-city.pl/api/order/1845566?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "18:30",
+       "formats": [
+        "3d"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 4",
+       "booking": "https://tickets.cinema-city.pl/api/order/1845558?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "19:40",
+       "formats": [],
+       "lang": "dubbed",
+       "auditorium": "Sala 2",
+       "booking": "https://tickets.cinema-city.pl/api/order/1845574?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "20:20",
+       "formats": [
+        "laser-barco"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 1",
+       "booking": "https://tickets.cinema-city.pl/api/order/1845568?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "21:50",
+       "formats": [
+        "3d"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 4",
+       "booking": "https://tickets.cinema-city.pl/api/order/1845560?lang=pl",
+       "soldOut": false
+      }
      ]
     },
     "1075": {
@@ -1996,6 +2766,300 @@
        "booking": "https://tickets.cinema-city.pl/api/order/1733239?lang=pl",
        "soldOut": false
       }
+     ],
+     "2026-12-21": [
+      {
+       "time": "10:20",
+       "formats": [],
+       "lang": "subbed",
+       "auditorium": "Sala 5",
+       "booking": "https://tickets.cinema-city.pl/api/order/1845435?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "11:50",
+       "formats": [
+        "3d"
+       ],
+       "lang": "dubbed",
+       "auditorium": "Sala 4",
+       "booking": "https://tickets.cinema-city.pl/api/order/1845417?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "13:00",
+       "formats": [],
+       "lang": "dubbed",
+       "auditorium": "Sala 3",
+       "booking": "https://tickets.cinema-city.pl/api/order/1845397?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "13:40",
+       "formats": [],
+       "lang": "subbed",
+       "auditorium": "Sala 5",
+       "booking": "https://tickets.cinema-city.pl/api/order/1845436?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "15:10",
+       "formats": [
+        "3d"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 4",
+       "booking": "https://tickets.cinema-city.pl/api/order/1845420?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "16:20",
+       "formats": [],
+       "lang": "dubbed",
+       "auditorium": "Sala 3",
+       "booking": "https://tickets.cinema-city.pl/api/order/1845405?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "17:00",
+       "formats": [],
+       "lang": "subbed",
+       "auditorium": "Sala 5",
+       "booking": "https://tickets.cinema-city.pl/api/order/1845437?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "18:30",
+       "formats": [
+        "3d"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 4",
+       "booking": "https://tickets.cinema-city.pl/api/order/1845431?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "19:40",
+       "formats": [],
+       "lang": "dubbed",
+       "auditorium": "Sala 3",
+       "booking": "https://tickets.cinema-city.pl/api/order/1845411?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "20:20",
+       "formats": [],
+       "lang": "subbed",
+       "auditorium": "Sala 5",
+       "booking": "https://tickets.cinema-city.pl/api/order/1845439?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "21:50",
+       "formats": [
+        "3d"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 4",
+       "booking": "https://tickets.cinema-city.pl/api/order/1845433?lang=pl",
+       "soldOut": false
+      }
+     ],
+     "2026-12-22": [
+      {
+       "time": "10:20",
+       "formats": [],
+       "lang": "subbed",
+       "auditorium": "Sala 5",
+       "booking": "https://tickets.cinema-city.pl/api/order/1845457?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "11:50",
+       "formats": [
+        "3d"
+       ],
+       "lang": "dubbed",
+       "auditorium": "Sala 4",
+       "booking": "https://tickets.cinema-city.pl/api/order/1845443?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "13:00",
+       "formats": [],
+       "lang": "dubbed",
+       "auditorium": "Sala 3",
+       "booking": "https://tickets.cinema-city.pl/api/order/1845451?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "13:40",
+       "formats": [],
+       "lang": "subbed",
+       "auditorium": "Sala 5",
+       "booking": "https://tickets.cinema-city.pl/api/order/1845459?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "15:10",
+       "formats": [
+        "3d"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 4",
+       "booking": "https://tickets.cinema-city.pl/api/order/1845445?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "16:20",
+       "formats": [],
+       "lang": "dubbed",
+       "auditorium": "Sala 3",
+       "booking": "https://tickets.cinema-city.pl/api/order/1845453?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "17:00",
+       "formats": [],
+       "lang": "subbed",
+       "auditorium": "Sala 5",
+       "booking": "https://tickets.cinema-city.pl/api/order/1845461?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "18:30",
+       "formats": [
+        "3d"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 4",
+       "booking": "https://tickets.cinema-city.pl/api/order/1845447?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "19:40",
+       "formats": [],
+       "lang": "dubbed",
+       "auditorium": "Sala 3",
+       "booking": "https://tickets.cinema-city.pl/api/order/1845455?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "20:20",
+       "formats": [],
+       "lang": "subbed",
+       "auditorium": "Sala 5",
+       "booking": "https://tickets.cinema-city.pl/api/order/1845463?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "21:50",
+       "formats": [
+        "3d"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 4",
+       "booking": "https://tickets.cinema-city.pl/api/order/1845449?lang=pl",
+       "soldOut": false
+      }
+     ],
+     "2026-12-23": [
+      {
+       "time": "10:20",
+       "formats": [],
+       "lang": "subbed",
+       "auditorium": "Sala 5",
+       "booking": "https://tickets.cinema-city.pl/api/order/1845458?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "11:50",
+       "formats": [
+        "3d"
+       ],
+       "lang": "dubbed",
+       "auditorium": "Sala 4",
+       "booking": "https://tickets.cinema-city.pl/api/order/1845444?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "13:00",
+       "formats": [],
+       "lang": "dubbed",
+       "auditorium": "Sala 3",
+       "booking": "https://tickets.cinema-city.pl/api/order/1845452?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "13:40",
+       "formats": [],
+       "lang": "subbed",
+       "auditorium": "Sala 5",
+       "booking": "https://tickets.cinema-city.pl/api/order/1845460?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "15:10",
+       "formats": [
+        "3d"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 4",
+       "booking": "https://tickets.cinema-city.pl/api/order/1845446?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "16:20",
+       "formats": [],
+       "lang": "dubbed",
+       "auditorium": "Sala 3",
+       "booking": "https://tickets.cinema-city.pl/api/order/1845454?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "17:00",
+       "formats": [],
+       "lang": "subbed",
+       "auditorium": "Sala 5",
+       "booking": "https://tickets.cinema-city.pl/api/order/1845462?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "18:30",
+       "formats": [
+        "3d"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 4",
+       "booking": "https://tickets.cinema-city.pl/api/order/1845448?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "19:40",
+       "formats": [],
+       "lang": "dubbed",
+       "auditorium": "Sala 3",
+       "booking": "https://tickets.cinema-city.pl/api/order/1845456?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "20:20",
+       "formats": [],
+       "lang": "subbed",
+       "auditorium": "Sala 5",
+       "booking": "https://tickets.cinema-city.pl/api/order/1845464?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "21:50",
+       "formats": [
+        "3d"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 4",
+       "booking": "https://tickets.cinema-city.pl/api/order/1845450?lang=pl",
+       "soldOut": false
+      }
      ]
     },
     "1079": {
@@ -2019,6 +3083,24 @@
        "soldOut": false
       },
       {
+       "time": "10:20",
+       "formats": [],
+       "lang": "dubbed",
+       "auditorium": "Sala 8",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846022?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "11:10",
+       "formats": [
+        "3d"
+       ],
+       "lang": "dubbed",
+       "auditorium": "Sala 11",
+       "booking": "https://tickets.cinema-city.pl/api/order/1845817?lang=pl",
+       "soldOut": false
+      },
+      {
        "time": "11:40",
        "formats": [],
        "lang": "dubbed",
@@ -2034,6 +3116,14 @@
        "lang": "subbed",
        "auditorium": "Sala 5",
        "booking": "https://tickets.cinema-city.pl/api/order/1732375?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "13:40",
+       "formats": [],
+       "lang": "subbed",
+       "auditorium": "Sala 8",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846024?lang=pl",
        "soldOut": false
       },
       {
@@ -2107,9 +3197,37 @@
        "auditorium": "Sala 8",
        "booking": "https://tickets.cinema-city.pl/api/order/1844635?lang=pl",
        "soldOut": false
+      },
+      {
+       "time": "21:30",
+       "formats": [
+        "3d"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 11",
+       "booking": "https://tickets.cinema-city.pl/api/order/1845824?lang=pl",
+       "soldOut": false
       }
      ],
      "2026-12-17": [
+      {
+       "time": "10:20",
+       "formats": [],
+       "lang": "dubbed",
+       "auditorium": "Sala 8",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846029?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "11:10",
+       "formats": [
+        "3d"
+       ],
+       "lang": "dubbed",
+       "auditorium": "Sala 11",
+       "booking": "https://tickets.cinema-city.pl/api/order/1845968?lang=pl",
+       "soldOut": false
+      },
       {
        "time": "11:40",
        "formats": [],
@@ -2126,6 +3244,14 @@
        "lang": "subbed",
        "auditorium": "Sala 5",
        "booking": "https://tickets.cinema-city.pl/api/order/1732452?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "13:40",
+       "formats": [],
+       "lang": "subbed",
+       "auditorium": "Sala 8",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846032?lang=pl",
        "soldOut": false
       },
       {
@@ -2183,9 +3309,37 @@
        "auditorium": "Sala 5",
        "booking": "https://tickets.cinema-city.pl/api/order/1732454?lang=pl",
        "soldOut": false
+      },
+      {
+       "time": "21:30",
+       "formats": [
+        "3d"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 11",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846015?lang=pl",
+       "soldOut": false
       }
      ],
      "2026-12-18": [
+      {
+       "time": "10:20",
+       "formats": [],
+       "lang": "dubbed",
+       "auditorium": "Sala 8",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846105?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "11:10",
+       "formats": [
+        "3d"
+       ],
+       "lang": "dubbed",
+       "auditorium": "Sala 11",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846041?lang=pl",
+       "soldOut": false
+      },
       {
        "time": "11:40",
        "formats": [],
@@ -2202,6 +3356,14 @@
        "lang": "subbed",
        "auditorium": "Sala 5",
        "booking": "https://tickets.cinema-city.pl/api/order/1732502?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "13:40",
+       "formats": [],
+       "lang": "subbed",
+       "auditorium": "Sala 8",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846110?lang=pl",
        "soldOut": false
       },
       {
@@ -2259,9 +3421,37 @@
        "auditorium": "Sala 5",
        "booking": "https://tickets.cinema-city.pl/api/order/1732509?lang=pl",
        "soldOut": false
+      },
+      {
+       "time": "21:30",
+       "formats": [
+        "3d"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 11",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846092?lang=pl",
+       "soldOut": false
       }
      ],
      "2026-12-19": [
+      {
+       "time": "10:20",
+       "formats": [],
+       "lang": "dubbed",
+       "auditorium": "Sala 8",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846166?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "11:10",
+       "formats": [
+        "3d"
+       ],
+       "lang": "dubbed",
+       "auditorium": "Sala 11",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846162?lang=pl",
+       "soldOut": false
+      },
       {
        "time": "11:40",
        "formats": [],
@@ -2278,6 +3468,14 @@
        "lang": "subbed",
        "auditorium": "Sala 5",
        "booking": "https://tickets.cinema-city.pl/api/order/1732593?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "13:40",
+       "formats": [],
+       "lang": "subbed",
+       "auditorium": "Sala 8",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846170?lang=pl",
        "soldOut": false
       },
       {
@@ -2335,9 +3533,37 @@
        "auditorium": "Sala 5",
        "booking": "https://tickets.cinema-city.pl/api/order/1732597?lang=pl",
        "soldOut": false
+      },
+      {
+       "time": "21:30",
+       "formats": [
+        "3d"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 11",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846164?lang=pl",
+       "soldOut": false
       }
      ],
      "2026-12-20": [
+      {
+       "time": "10:20",
+       "formats": [],
+       "lang": "dubbed",
+       "auditorium": "Sala 8",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846226?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "11:10",
+       "formats": [
+        "3d"
+       ],
+       "lang": "dubbed",
+       "auditorium": "Sala 11",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846173?lang=pl",
+       "soldOut": false
+      },
       {
        "time": "11:40",
        "formats": [],
@@ -2354,6 +3580,14 @@
        "lang": "subbed",
        "auditorium": "Sala 5",
        "booking": "https://tickets.cinema-city.pl/api/order/1732594?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "13:40",
+       "formats": [],
+       "lang": "subbed",
+       "auditorium": "Sala 8",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846218?lang=pl",
        "soldOut": false
       },
       {
@@ -2410,6 +3644,334 @@
        "lang": "subbed",
        "auditorium": "Sala 5",
        "booking": "https://tickets.cinema-city.pl/api/order/1732598?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "21:30",
+       "formats": [
+        "3d"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 11",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846179?lang=pl",
+       "soldOut": false
+      }
+     ],
+     "2026-12-21": [
+      {
+       "time": "10:00",
+       "formats": [
+        "laser-barco"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 5",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846661?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "11:30",
+       "formats": [
+        "3d"
+       ],
+       "lang": "dubbed",
+       "auditorium": "Sala 11",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846677?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "12:20",
+       "formats": [],
+       "lang": "dubbed",
+       "auditorium": "Sala 7",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846672?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "13:20",
+       "formats": [
+        "laser-barco"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 5",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846663?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "14:50",
+       "formats": [
+        "3d"
+       ],
+       "lang": "dubbed",
+       "auditorium": "Sala 11",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846678?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "15:40",
+       "formats": [],
+       "lang": "dubbed",
+       "auditorium": "Sala 7",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846674?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "16:40",
+       "formats": [
+        "laser-barco"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 5",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846666?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "18:10",
+       "formats": [
+        "3d"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 11",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846679?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "19:00",
+       "formats": [],
+       "lang": "dubbed",
+       "auditorium": "Sala 7",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846676?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "20:00",
+       "formats": [
+        "laser-barco"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 5",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846668?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "21:30",
+       "formats": [
+        "3d"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 11",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846680?lang=pl",
+       "soldOut": false
+      }
+     ],
+     "2026-12-22": [
+      {
+       "time": "10:00",
+       "formats": [
+        "laser-barco"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 5",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846681?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "11:30",
+       "formats": [
+        "3d"
+       ],
+       "lang": "dubbed",
+       "auditorium": "Sala 11",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846689?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "12:20",
+       "formats": [],
+       "lang": "dubbed",
+       "auditorium": "Sala 7",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846697?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "13:20",
+       "formats": [
+        "laser-barco"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 5",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846683?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "14:50",
+       "formats": [
+        "3d"
+       ],
+       "lang": "dubbed",
+       "auditorium": "Sala 11",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846691?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "15:40",
+       "formats": [],
+       "lang": "dubbed",
+       "auditorium": "Sala 7",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846699?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "16:40",
+       "formats": [
+        "laser-barco"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 5",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846685?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "18:10",
+       "formats": [
+        "3d"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 11",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846693?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "19:00",
+       "formats": [],
+       "lang": "dubbed",
+       "auditorium": "Sala 7",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846701?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "20:00",
+       "formats": [
+        "laser-barco"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 5",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846687?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "21:30",
+       "formats": [
+        "3d"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 11",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846695?lang=pl",
+       "soldOut": false
+      }
+     ],
+     "2026-12-23": [
+      {
+       "time": "10:00",
+       "formats": [
+        "laser-barco"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 5",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846682?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "11:30",
+       "formats": [
+        "3d"
+       ],
+       "lang": "dubbed",
+       "auditorium": "Sala 11",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846690?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "12:20",
+       "formats": [],
+       "lang": "dubbed",
+       "auditorium": "Sala 7",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846698?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "13:20",
+       "formats": [
+        "laser-barco"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 5",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846684?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "14:50",
+       "formats": [
+        "3d"
+       ],
+       "lang": "dubbed",
+       "auditorium": "Sala 11",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846692?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "15:40",
+       "formats": [],
+       "lang": "dubbed",
+       "auditorium": "Sala 7",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846700?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "16:40",
+       "formats": [
+        "laser-barco"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 5",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846686?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "18:10",
+       "formats": [
+        "3d"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 11",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846694?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "19:00",
+       "formats": [],
+       "lang": "dubbed",
+       "auditorium": "Sala 7",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846702?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "20:00",
+       "formats": [
+        "laser-barco"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 5",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846688?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "21:30",
+       "formats": [
+        "3d"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 11",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846696?lang=pl",
        "soldOut": false
       }
      ]
@@ -2810,6 +4372,318 @@
        "booking": "https://tickets.cinema-city.pl/api/order/1732369?lang=pl",
        "soldOut": false
       }
+     ],
+     "2026-12-21": [
+      {
+       "time": "11:30",
+       "formats": [
+        "3d"
+       ],
+       "lang": "dubbed",
+       "auditorium": "Sala 6",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846272?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "12:20",
+       "formats": [],
+       "lang": "dubbed",
+       "auditorium": "Sala 3",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846264?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "13:20",
+       "formats": [
+        "laser-barco"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 1",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846260?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "14:50",
+       "formats": [
+        "3d"
+       ],
+       "lang": "dubbed",
+       "auditorium": "Sala 6",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846274?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "15:40",
+       "formats": [],
+       "lang": "dubbed",
+       "auditorium": "Sala 3",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846266?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "16:40",
+       "formats": [
+        "laser-barco"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 1",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846261?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "18:10",
+       "formats": [
+        "3d"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 6",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846275?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "19:00",
+       "formats": [],
+       "lang": "dubbed",
+       "auditorium": "Sala 3",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846268?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "20:00",
+       "formats": [
+        "laser-barco"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 1",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846262?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "21:30",
+       "formats": [
+        "3d"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 6",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846276?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "22:20",
+       "formats": [],
+       "lang": "subbed",
+       "auditorium": "Sala 3",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846269?lang=pl",
+       "soldOut": false
+      }
+     ],
+     "2026-12-22": [
+      {
+       "time": "11:30",
+       "formats": [
+        "3d"
+       ],
+       "lang": "dubbed",
+       "auditorium": "Sala 6",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846292?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "12:20",
+       "formats": [],
+       "lang": "dubbed",
+       "auditorium": "Sala 3",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846282?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "13:20",
+       "formats": [
+        "laser-barco"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 1",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846278?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "14:50",
+       "formats": [
+        "3d"
+       ],
+       "lang": "dubbed",
+       "auditorium": "Sala 6",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846294?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "15:40",
+       "formats": [],
+       "lang": "dubbed",
+       "auditorium": "Sala 3",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846283?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "16:40",
+       "formats": [
+        "laser-barco"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 1",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846280?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "18:10",
+       "formats": [
+        "3d"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 6",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846295?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "19:00",
+       "formats": [],
+       "lang": "dubbed",
+       "auditorium": "Sala 3",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846285?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "20:00",
+       "formats": [
+        "laser-barco"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 1",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846281?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "21:30",
+       "formats": [
+        "3d"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 6",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846296?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "22:20",
+       "formats": [],
+       "lang": "subbed",
+       "auditorium": "Sala 3",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846287?lang=pl",
+       "soldOut": false
+      }
+     ],
+     "2026-12-23": [
+      {
+       "time": "11:30",
+       "formats": [
+        "3d"
+       ],
+       "lang": "dubbed",
+       "auditorium": "Sala 6",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846347?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "12:20",
+       "formats": [],
+       "lang": "dubbed",
+       "auditorium": "Sala 3",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846341?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "13:20",
+       "formats": [
+        "laser-barco"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 1",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846334?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "14:50",
+       "formats": [
+        "3d"
+       ],
+       "lang": "dubbed",
+       "auditorium": "Sala 6",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846349?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "15:40",
+       "formats": [],
+       "lang": "dubbed",
+       "auditorium": "Sala 3",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846342?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "16:40",
+       "formats": [
+        "laser-barco"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 1",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846335?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "18:10",
+       "formats": [
+        "3d"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 6",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846352?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "19:00",
+       "formats": [],
+       "lang": "dubbed",
+       "auditorium": "Sala 3",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846344?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "20:00",
+       "formats": [
+        "laser-barco"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 1",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846338?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "21:30",
+       "formats": [
+        "3d"
+       ],
+       "lang": "subbed",
+       "auditorium": "Sala 6",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846354?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "22:20",
+       "formats": [],
+       "lang": "subbed",
+       "auditorium": "Sala 3",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846346?lang=pl",
+       "soldOut": false
+      }
      ]
     }
    },
@@ -2920,16 +4794,6 @@
      ]
     },
     "1079": {
-     "2026-11-29": [
-      {
-       "time": "16:30",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 3",
-       "booking": "https://tickets.cinema-city.pl/api/order/1837072?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "16:30",
@@ -5174,6 +7038,162 @@
        "booking": "https://tickets.cinema-city.pl/api/order/1765737?lang=pl",
        "soldOut": false
       }
+     ],
+     "2026-12-21": [
+      {
+       "time": "10:00",
+       "formats": [
+        "imax"
+       ],
+       "lang": "dubbed",
+       "auditorium": "Imax",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846358?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "13:15",
+       "formats": [
+        "imax"
+       ],
+       "lang": "subbed",
+       "auditorium": "Imax",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846361?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "16:30",
+       "formats": [
+        "imax"
+       ],
+       "lang": "subbed",
+       "auditorium": "Imax",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846535?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "19:45",
+       "formats": [
+        "imax"
+       ],
+       "lang": "subbed",
+       "auditorium": "Imax",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846364?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "23:00",
+       "formats": [
+        "imax"
+       ],
+       "lang": "subbed",
+       "auditorium": "Imax",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846368?lang=pl",
+       "soldOut": false
+      }
+     ],
+     "2026-12-22": [
+      {
+       "time": "10:00",
+       "formats": [
+        "imax"
+       ],
+       "lang": "dubbed",
+       "auditorium": "Imax",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846376?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "13:15",
+       "formats": [
+        "imax"
+       ],
+       "lang": "subbed",
+       "auditorium": "Imax",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846378?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "16:30",
+       "formats": [
+        "imax"
+       ],
+       "lang": "subbed",
+       "auditorium": "Imax",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846380?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "19:45",
+       "formats": [
+        "imax"
+       ],
+       "lang": "subbed",
+       "auditorium": "Imax",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846382?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "23:00",
+       "formats": [
+        "imax"
+       ],
+       "lang": "subbed",
+       "auditorium": "Imax",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846384?lang=pl",
+       "soldOut": false
+      }
+     ],
+     "2026-12-23": [
+      {
+       "time": "10:00",
+       "formats": [
+        "imax"
+       ],
+       "lang": "dubbed",
+       "auditorium": "Imax",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846377?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "13:15",
+       "formats": [
+        "imax"
+       ],
+       "lang": "subbed",
+       "auditorium": "Imax",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846379?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "16:30",
+       "formats": [
+        "imax"
+       ],
+       "lang": "subbed",
+       "auditorium": "Imax",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846381?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "19:45",
+       "formats": [
+        "imax"
+       ],
+       "lang": "subbed",
+       "auditorium": "Imax",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846383?lang=pl",
+       "soldOut": false
+      },
+      {
+       "time": "23:00",
+       "formats": [
+        "imax"
+       ],
+       "lang": "subbed",
+       "auditorium": "Imax",
+       "booking": "https://tickets.cinema-city.pl/api/order/1846385?lang=pl",
+       "soldOut": false
+      }
      ]
     },
     "1069": {
@@ -6776,16 +8796,6 @@
    ],
    "showings": {
     "1065": {
-     "2026-11-29": [
-      {
-       "time": "15:15",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 3",
-       "booking": "https://tickets.cinema-city.pl/api/order/1833823?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "15:15",
@@ -6828,16 +8838,6 @@
      ]
     },
     "1069": {
-     "2026-11-29": [
-      {
-       "time": "20:30",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 9",
-       "booking": "https://tickets.cinema-city.pl/api/order/1832638?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "20:30",
@@ -6880,24 +8880,6 @@
      ]
     },
     "1079": {
-     "2026-11-29": [
-      {
-       "time": "14:30",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 6",
-       "booking": "https://tickets.cinema-city.pl/api/order/1842937?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "17:10",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 6",
-       "booking": "https://tickets.cinema-city.pl/api/order/1842939?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "14:30",
@@ -6990,40 +8972,6 @@
    ],
    "showings": {
     "1065": {
-     "2026-11-29": [
-      {
-       "time": "14:00",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 7",
-       "booking": "https://tickets.cinema-city.pl/api/order/1834899?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "16:40",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 7",
-       "booking": "https://tickets.cinema-city.pl/api/order/1834893?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "19:20",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 7",
-       "booking": "https://tickets.cinema-city.pl/api/order/1834887?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "22:00",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 7",
-       "booking": "https://tickets.cinema-city.pl/api/order/1834881?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "09:30",
@@ -7202,24 +9150,6 @@
      ]
     },
     "1069": {
-     "2026-11-29": [
-      {
-       "time": "17:30",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 3",
-       "booking": "https://tickets.cinema-city.pl/api/order/1833771?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "20:10",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 3",
-       "booking": "https://tickets.cinema-city.pl/api/order/1833773?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "11:00",
@@ -7352,24 +9282,6 @@
      ]
     },
     "1075": {
-     "2026-11-29": [
-      {
-       "time": "14:10",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 6",
-       "booking": "https://tickets.cinema-city.pl/api/order/1837107?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "19:20",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 6",
-       "booking": "https://tickets.cinema-city.pl/api/order/1837108?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "14:10",
@@ -7468,38 +9380,6 @@
      ]
     },
     "1079": {
-     "2026-11-29": [
-      {
-       "time": "15:40",
-       "formats": [
-        "laser-barco"
-       ],
-       "lang": "dubbed",
-       "auditorium": "Sala 4",
-       "booking": "https://tickets.cinema-city.pl/api/order/1841169?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "18:20",
-       "formats": [
-        "laser-barco"
-       ],
-       "lang": "subbed",
-       "auditorium": "Sala 4",
-       "booking": "https://tickets.cinema-city.pl/api/order/1841179?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "21:00",
-       "formats": [
-        "laser-barco"
-       ],
-       "lang": "subbed",
-       "auditorium": "Sala 4",
-       "booking": "https://tickets.cinema-city.pl/api/order/1841184?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "10:20",
@@ -7712,24 +9592,6 @@
      ]
     },
     "1089": {
-     "2026-11-29": [
-      {
-       "time": "14:40",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 3",
-       "booking": "https://tickets.cinema-city.pl/api/order/1833137?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "17:20",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 3",
-       "booking": "https://tickets.cinema-city.pl/api/order/1833163?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "10:30",
@@ -8066,56 +9928,6 @@
    ],
    "showings": {
     "1065": {
-     "2026-11-29": [
-      {
-       "time": "13:30",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 9",
-       "booking": "https://tickets.cinema-city.pl/api/order/1817263?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "14:40",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 10",
-       "booking": "https://tickets.cinema-city.pl/api/order/1834851?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "16:00",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 9",
-       "booking": "https://tickets.cinema-city.pl/api/order/1817266?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "17:10",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 10",
-       "booking": "https://tickets.cinema-city.pl/api/order/1834775?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "18:30",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 9",
-       "booking": "https://tickets.cinema-city.pl/api/order/1817269?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "21:00",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 9",
-       "booking": "https://tickets.cinema-city.pl/api/order/1817272?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "11:00",
@@ -8434,48 +10246,6 @@
      ]
     },
     "1069": {
-     "2026-11-29": [
-      {
-       "time": "13:30",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 6",
-       "booking": "https://tickets.cinema-city.pl/api/order/1817846?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "15:00",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 3",
-       "booking": "https://tickets.cinema-city.pl/api/order/1833769?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "16:00",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 6",
-       "booking": "https://tickets.cinema-city.pl/api/order/1817848?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "18:30",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 6",
-       "booking": "https://tickets.cinema-city.pl/api/order/1817850?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "21:00",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 6",
-       "booking": "https://tickets.cinema-city.pl/api/order/1817852?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "10:00",
@@ -8778,40 +10548,6 @@
      ]
     },
     "1075": {
-     "2026-11-29": [
-      {
-       "time": "13:30",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 1",
-       "booking": "https://tickets.cinema-city.pl/api/order/1817896?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "16:00",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 1",
-       "booking": "https://tickets.cinema-city.pl/api/order/1817897?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "18:30",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 1",
-       "booking": "https://tickets.cinema-city.pl/api/order/1817898?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "21:00",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 1",
-       "booking": "https://tickets.cinema-city.pl/api/order/1817899?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "11:00",
@@ -9058,48 +10794,6 @@
      ]
     },
     "1079": {
-     "2026-11-29": [
-      {
-       "time": "14:00",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 12",
-       "booking": "https://tickets.cinema-city.pl/api/order/1840910?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "15:30",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 7",
-       "booking": "https://tickets.cinema-city.pl/api/order/1817297?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "16:30",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 12",
-       "booking": "https://tickets.cinema-city.pl/api/order/1840916?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "18:00",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 7",
-       "booking": "https://tickets.cinema-city.pl/api/order/1817299?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "20:30",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 7",
-       "booking": "https://tickets.cinema-city.pl/api/order/1817301?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "10:30",
@@ -9418,40 +11112,6 @@
      ]
     },
     "1089": {
-     "2026-11-29": [
-      {
-       "time": "14:30",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 4",
-       "booking": "https://tickets.cinema-city.pl/api/order/1832920?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "15:30",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 2",
-       "booking": "https://tickets.cinema-city.pl/api/order/1817891?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "18:00",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 2",
-       "booking": "https://tickets.cinema-city.pl/api/order/1817893?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "20:30",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 2",
-       "booking": "https://tickets.cinema-city.pl/api/order/1817894?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "10:30",
@@ -9760,92 +11420,6 @@
    ],
    "showings": {
     "1065": {
-     "2026-11-29": [
-      {
-       "time": "13:50",
-       "formats": [
-        "laser-barco"
-       ],
-       "lang": "subbed",
-       "auditorium": "Sala 1",
-       "booking": "https://tickets.cinema-city.pl/api/order/1833214?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "14:40",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 8",
-       "booking": "https://tickets.cinema-city.pl/api/order/1834869?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "15:10",
-       "formats": [
-        "imax"
-       ],
-       "lang": "subbed",
-       "auditorium": "Imax",
-       "booking": "https://tickets.cinema-city.pl/api/order/1834757?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "17:10",
-       "formats": [
-        "laser-barco"
-       ],
-       "lang": "subbed",
-       "auditorium": "Sala 1",
-       "booking": "https://tickets.cinema-city.pl/api/order/1833220?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "18:00",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 8",
-       "booking": "https://tickets.cinema-city.pl/api/order/1834863?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "18:30",
-       "formats": [
-        "imax"
-       ],
-       "lang": "subbed",
-       "auditorium": "Imax",
-       "booking": "https://tickets.cinema-city.pl/api/order/1834751?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "20:30",
-       "formats": [
-        "laser-barco"
-       ],
-       "lang": "subbed",
-       "auditorium": "Sala 1",
-       "booking": "https://tickets.cinema-city.pl/api/order/1833226?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "21:20",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 8",
-       "booking": "https://tickets.cinema-city.pl/api/order/1835248?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "21:50",
-       "formats": [
-        "imax"
-       ],
-       "lang": "subbed",
-       "auditorium": "Imax",
-       "booking": "https://tickets.cinema-city.pl/api/order/1834745?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "11:20",
@@ -10240,54 +11814,6 @@
      ]
     },
     "1069": {
-     "2026-11-29": [
-      {
-       "time": "13:20",
-       "formats": [
-        "laser-barco"
-       ],
-       "lang": "subbed",
-       "auditorium": "Sala 1",
-       "booking": "https://tickets.cinema-city.pl/api/order/1833281?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "16:40",
-       "formats": [
-        "laser-barco"
-       ],
-       "lang": "subbed",
-       "auditorium": "Sala 1",
-       "booking": "https://tickets.cinema-city.pl/api/order/1833282?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "18:10",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 7",
-       "booking": "https://tickets.cinema-city.pl/api/order/1832854?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "20:00",
-       "formats": [
-        "laser-barco"
-       ],
-       "lang": "subbed",
-       "auditorium": "Sala 1",
-       "booking": "https://tickets.cinema-city.pl/api/order/1833283?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "21:30",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 7",
-       "booking": "https://tickets.cinema-city.pl/api/order/1832860?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "11:20",
@@ -10514,48 +12040,6 @@
      ]
     },
     "1075": {
-     "2026-11-29": [
-      {
-       "time": "13:20",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 5",
-       "booking": "https://tickets.cinema-city.pl/api/order/1836733?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "16:40",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 5",
-       "booking": "https://tickets.cinema-city.pl/api/order/1836739?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "18:10",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 3",
-       "booking": "https://tickets.cinema-city.pl/api/order/1835758?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "20:00",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 5",
-       "booking": "https://tickets.cinema-city.pl/api/order/1836745?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "21:40",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 3",
-       "booking": "https://tickets.cinema-city.pl/api/order/1835760?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "11:00",
@@ -10734,52 +12218,6 @@
      ]
     },
     "1079": {
-     "2026-11-29": [
-      {
-       "time": "14:10",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 1",
-       "booking": "https://tickets.cinema-city.pl/api/order/1835342?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "15:40",
-       "formats": [
-        "laser-barco"
-       ],
-       "lang": "subbed",
-       "auditorium": "Sala 5",
-       "booking": "https://tickets.cinema-city.pl/api/order/1837423?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "17:30",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 1",
-       "booking": "https://tickets.cinema-city.pl/api/order/1835348?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "19:00",
-       "formats": [
-        "laser-barco"
-       ],
-       "lang": "subbed",
-       "auditorium": "Sala 5",
-       "booking": "https://tickets.cinema-city.pl/api/order/1837429?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "20:50",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 1",
-       "booking": "https://tickets.cinema-city.pl/api/order/1835354?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "10:50",
@@ -11032,32 +12470,6 @@
      ]
     },
     "1089": {
-     "2026-11-29": [
-      {
-       "time": "16:20",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 1",
-       "booking": "https://tickets.cinema-city.pl/api/order/1833114?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "19:40",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 1",
-       "booking": "https://tickets.cinema-city.pl/api/order/1833115?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "21:20",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 6",
-       "booking": "https://tickets.cinema-city.pl/api/order/1833402?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "13:00",
@@ -11269,16 +12681,6 @@
    ],
    "showings": {
     "1079": {
-     "2026-11-29": [
-      {
-       "time": "22:20",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 2",
-       "booking": "https://tickets.cinema-city.pl/api/order/1836125?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "22:20",
@@ -11363,18 +12765,6 @@
    ],
    "showings": {
     "1079": {
-     "2026-11-29": [
-      {
-       "time": "22:20",
-       "formats": [
-        "laser-barco"
-       ],
-       "lang": "subbed",
-       "auditorium": "Sala 5",
-       "booking": "https://tickets.cinema-city.pl/api/order/1837435?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "22:20",
@@ -11464,16 +12854,6 @@
    ],
    "showings": {
     "1065": {
-     "2026-11-29": [
-      {
-       "time": "16:00",
-       "formats": [],
-       "lang": null,
-       "auditorium": "Sala 2",
-       "booking": "https://tickets.cinema-city.pl/api/order/1833620?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "16:00",
@@ -11526,16 +12906,6 @@
    ],
    "showings": {
     "1065": {
-     "2026-11-29": [
-      {
-       "time": "17:20",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 13",
-       "booking": "https://tickets.cinema-city.pl/api/order/1834835?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "17:20",
@@ -11578,24 +12948,6 @@
      ]
     },
     "1069": {
-     "2026-11-29": [
-      {
-       "time": "17:00",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 8",
-       "booking": "https://tickets.cinema-city.pl/api/order/1835898?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "19:50",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 8",
-       "booking": "https://tickets.cinema-city.pl/api/order/1843660?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "16:45",
@@ -11646,16 +12998,6 @@
      ]
     },
     "1075": {
-     "2026-11-29": [
-      {
-       "time": "20:10",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 2",
-       "booking": "https://tickets.cinema-city.pl/api/order/1834549?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "20:10",
@@ -11698,24 +13040,6 @@
      ]
     },
     "1079": {
-     "2026-11-29": [
-      {
-       "time": "13:40",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 3",
-       "booking": "https://tickets.cinema-city.pl/api/order/1837066?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "19:30",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 2",
-       "booking": "https://tickets.cinema-city.pl/api/order/1836119?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "13:40",
@@ -11790,16 +13114,6 @@
      ]
     },
     "1089": {
-     "2026-11-29": [
-      {
-       "time": "20:20",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 7",
-       "booking": "https://tickets.cinema-city.pl/api/order/1833678?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "20:20",
@@ -11885,16 +13199,6 @@
    ],
    "showings": {
     "1065": {
-     "2026-11-29": [
-      {
-       "time": "16:20",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 12",
-       "booking": "https://tickets.cinema-city.pl/api/order/1834811?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "11:00",
@@ -11977,16 +13281,6 @@
      ]
     },
     "1069": {
-     "2026-11-29": [
-      {
-       "time": "15:10",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 9",
-       "booking": "https://tickets.cinema-city.pl/api/order/1832656?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "11:00",
@@ -12153,16 +13447,6 @@
      ]
     },
     "1089": {
-     "2026-11-29": [
-      {
-       "time": "15:00",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 7",
-       "booking": "https://tickets.cinema-city.pl/api/order/1833612?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-12-01": [
       {
        "time": "15:00",
@@ -12424,16 +13708,6 @@
    ],
    "showings": {
     "1065": {
-     "2026-11-29": [
-      {
-       "time": "20:10",
-       "formats": [],
-       "lang": null,
-       "auditorium": "Sala 13",
-       "booking": "https://tickets.cinema-city.pl/api/order/1834841?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "11:50",
@@ -12508,16 +13782,6 @@
      ]
     },
     "1069": {
-     "2026-11-29": [
-      {
-       "time": "14:40",
-       "formats": [],
-       "lang": null,
-       "auditorium": "Sala 7",
-       "booking": "https://tickets.cinema-city.pl/api/order/1832866?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "14:40",
@@ -12560,16 +13824,6 @@
      ]
     },
     "1075": {
-     "2026-11-29": [
-      {
-       "time": "14:30",
-       "formats": [],
-       "lang": null,
-       "auditorium": "Sala 4",
-       "booking": "https://tickets.cinema-city.pl/api/order/1836148?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "12:00",
@@ -12636,16 +13890,6 @@
      ]
     },
     "1079": {
-     "2026-11-29": [
-      {
-       "time": "19:50",
-       "formats": [],
-       "lang": null,
-       "auditorium": "Sala 6",
-       "booking": "https://tickets.cinema-city.pl/api/order/1842941?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "11:00",
@@ -12720,16 +13964,6 @@
      ]
     },
     "1089": {
-     "2026-11-29": [
-      {
-       "time": "16:15",
-       "formats": [],
-       "lang": null,
-       "auditorium": "Sala 8",
-       "booking": "https://tickets.cinema-city.pl/api/order/1833052?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-12-01": [
       {
        "time": "10:30",
@@ -12964,16 +14198,6 @@
    ],
    "showings": {
     "1065": {
-     "2026-11-29": [
-      {
-       "time": "19:40",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 10",
-       "booking": "https://tickets.cinema-city.pl/api/order/1834769?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "19:40",
@@ -13016,16 +14240,6 @@
      ]
     },
     "1075": {
-     "2026-11-29": [
-      {
-       "time": "18:00",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 2",
-       "booking": "https://tickets.cinema-city.pl/api/order/1834546?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "18:00",
@@ -13068,24 +14282,6 @@
      ]
     },
     "1079": {
-     "2026-11-29": [
-      {
-       "time": "19:00",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 12",
-       "booking": "https://tickets.cinema-city.pl/api/order/1840922?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "21:00",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 12",
-       "booking": "https://tickets.cinema-city.pl/api/order/1840928?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "19:00",
@@ -13199,16 +14395,6 @@
    ],
    "showings": {
     "1079": {
-     "2026-11-29": [
-      {
-       "time": "20:50",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 13",
-       "booking": "https://tickets.cinema-city.pl/api/order/1840676?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "20:50",
@@ -13507,16 +14693,6 @@
    ],
    "showings": {
     "1065": {
-     "2026-11-29": [
-      {
-       "time": "20:50",
-       "formats": [],
-       "lang": null,
-       "auditorium": "Sala 11",
-       "booking": "https://tickets.cinema-city.pl/api/order/1834805?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "20:50",
@@ -13559,16 +14735,6 @@
      ]
     },
     "1069": {
-     "2026-11-29": [
-      {
-       "time": "17:40",
-       "formats": [],
-       "lang": null,
-       "auditorium": "Sala 9",
-       "booking": "https://tickets.cinema-city.pl/api/order/1832644?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "17:40",
@@ -13611,16 +14777,6 @@
      ]
     },
     "1075": {
-     "2026-11-29": [
-      {
-       "time": "15:00",
-       "formats": [],
-       "lang": null,
-       "auditorium": "Sala 2",
-       "booking": "https://tickets.cinema-city.pl/api/order/1834517?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-12-01": [
       {
        "time": "12:50",
@@ -13653,16 +14809,6 @@
      ]
     },
     "1079": {
-     "2026-11-29": [
-      {
-       "time": "17:50",
-       "formats": [],
-       "lang": null,
-       "auditorium": "Sala 10",
-       "booking": "https://tickets.cinema-city.pl/api/order/1842093?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "17:50",
@@ -13695,16 +14841,6 @@
      ]
     },
     "1089": {
-     "2026-11-29": [
-      {
-       "time": "17:30",
-       "formats": [],
-       "lang": null,
-       "auditorium": "Sala 7",
-       "booking": "https://tickets.cinema-city.pl/api/order/1833654?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "17:30",
@@ -13788,16 +14924,6 @@
    ],
    "showings": {
     "1065": {
-     "2026-11-29": [
-      {
-       "time": "15:45",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 13",
-       "booking": "https://tickets.cinema-city.pl/api/order/1834829?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "15:45",
@@ -13995,24 +15121,6 @@
    ],
    "showings": {
     "1065": {
-     "2026-11-29": [
-      {
-       "time": "18:20",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 2",
-       "booking": "https://tickets.cinema-city.pl/api/order/1833623?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "21:00",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 2",
-       "booking": "https://tickets.cinema-city.pl/api/order/1833626?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "18:20",
@@ -14087,16 +15195,6 @@
      ]
     },
     "1089": {
-     "2026-11-29": [
-      {
-       "time": "20:10",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 8",
-       "booking": "https://tickets.cinema-city.pl/api/order/1833064?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "20:10",
@@ -14220,24 +15318,6 @@
    ],
    "showings": {
     "1065": {
-     "2026-11-29": [
-      {
-       "time": "14:00",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 11",
-       "booking": "https://tickets.cinema-city.pl/api/order/1834793?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "16:00",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 11",
-       "booking": "https://tickets.cinema-city.pl/api/order/1834799?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "12:00",
@@ -14658,40 +15738,6 @@
    ],
    "showings": {
     "1065": {
-     "2026-11-29": [
-      {
-       "time": "14:00",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 5",
-       "booking": "https://tickets.cinema-city.pl/api/order/1834127?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "16:30",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 5",
-       "booking": "https://tickets.cinema-city.pl/api/order/1804118?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "19:00",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 5",
-       "booking": "https://tickets.cinema-city.pl/api/order/1804120?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "21:30",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 5",
-       "booking": "https://tickets.cinema-city.pl/api/order/1804122?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "11:30",
@@ -14862,32 +15908,6 @@
      ]
     },
     "1069": {
-     "2026-11-29": [
-      {
-       "time": "16:30",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 2",
-       "booking": "https://tickets.cinema-city.pl/api/order/1804195?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "19:00",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 2",
-       "booking": "https://tickets.cinema-city.pl/api/order/1804197?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "21:30",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 2",
-       "booking": "https://tickets.cinema-city.pl/api/order/1804199?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "16:30",
@@ -14994,32 +16014,6 @@
      ]
     },
     "1075": {
-     "2026-11-29": [
-      {
-       "time": "16:30",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 7",
-       "booking": "https://tickets.cinema-city.pl/api/order/1804047?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "19:00",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 7",
-       "booking": "https://tickets.cinema-city.pl/api/order/1804049?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "21:30",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 7",
-       "booking": "https://tickets.cinema-city.pl/api/order/1804051?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "16:30",
@@ -15118,40 +16112,6 @@
      ]
     },
     "1079": {
-     "2026-11-29": [
-      {
-       "time": "14:30",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 9",
-       "booking": "https://tickets.cinema-city.pl/api/order/1841881?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "17:00",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 9",
-       "booking": "https://tickets.cinema-city.pl/api/order/1804153?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "19:30",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 9",
-       "booking": "https://tickets.cinema-city.pl/api/order/1804155?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "22:00",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 9",
-       "booking": "https://tickets.cinema-city.pl/api/order/1804157?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "12:00",
@@ -15322,32 +16282,6 @@
      ]
     },
     "1089": {
-     "2026-11-29": [
-      {
-       "time": "17:00",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 4",
-       "booking": "https://tickets.cinema-city.pl/api/order/1803789?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "19:30",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 4",
-       "booking": "https://tickets.cinema-city.pl/api/order/1803791?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "22:00",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 4",
-       "booking": "https://tickets.cinema-city.pl/api/order/1803793?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "17:10",
@@ -15494,16 +16428,6 @@
    ],
    "showings": {
     "1065": {
-     "2026-11-29": [
-      {
-       "time": "21:40",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 10",
-       "booking": "https://tickets.cinema-city.pl/api/order/1834781?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "21:40",
@@ -15546,16 +16470,6 @@
      ]
     },
     "1069": {
-     "2026-11-29": [
-      {
-       "time": "20:50",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 4",
-       "booking": "https://tickets.cinema-city.pl/api/order/1834351?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "20:50",
@@ -15598,16 +16512,6 @@
      ]
     },
     "1075": {
-     "2026-11-29": [
-      {
-       "time": "21:00",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 4",
-       "booking": "https://tickets.cinema-city.pl/api/order/1836362?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "21:00",
@@ -15650,16 +16554,6 @@
      ]
     },
     "1079": {
-     "2026-11-29": [
-      {
-       "time": "21:20",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 3",
-       "booking": "https://tickets.cinema-city.pl/api/order/1837078?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "21:20",
@@ -15702,16 +16596,6 @@
      ]
     },
     "1089": {
-     "2026-11-29": [
-      {
-       "time": "16:00",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 6",
-       "booking": "https://tickets.cinema-city.pl/api/order/1833272?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "16:00",
@@ -15795,16 +16679,6 @@
    ],
    "showings": {
     "1065": {
-     "2026-11-29": [
-      {
-       "time": "18:50",
-       "formats": [],
-       "lang": null,
-       "auditorium": "Sala 12",
-       "booking": "https://tickets.cinema-city.pl/api/order/1834817?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "18:50",
@@ -15847,16 +16721,6 @@
      ]
     },
     "1069": {
-     "2026-11-29": [
-      {
-       "time": "15:20",
-       "formats": [],
-       "lang": null,
-       "auditorium": "Sala 5",
-       "booking": "https://tickets.cinema-city.pl/api/order/1835017?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "15:20",
@@ -15899,16 +16763,6 @@
      ]
     },
     "1075": {
-     "2026-11-29": [
-      {
-       "time": "16:50",
-       "formats": [],
-       "lang": null,
-       "auditorium": "Sala 6",
-       "booking": "https://tickets.cinema-city.pl/api/order/1837110?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "16:50",
@@ -15941,24 +16795,6 @@
      ]
     },
     "1079": {
-     "2026-11-29": [
-      {
-       "time": "14:30",
-       "formats": [],
-       "lang": null,
-       "auditorium": "Sala 2",
-       "booking": "https://tickets.cinema-city.pl/api/order/1836107?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "17:00",
-       "formats": [],
-       "lang": null,
-       "auditorium": "Sala 2",
-       "booking": "https://tickets.cinema-city.pl/api/order/1836113?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "14:30",
@@ -16041,16 +16877,6 @@
      ]
     },
     "1089": {
-     "2026-11-29": [
-      {
-       "time": "20:00",
-       "formats": [],
-       "lang": null,
-       "auditorium": "Sala 3",
-       "booking": "https://tickets.cinema-city.pl/api/order/1833166?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "20:00",
@@ -16142,16 +16968,6 @@
    ],
    "showings": {
     "1079": {
-     "2026-11-29": [
-      {
-       "time": "20:40",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 10",
-       "booking": "https://tickets.cinema-city.pl/api/order/1842096?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "20:40",
@@ -16413,40 +17229,6 @@
    ],
    "showings": {
     "1065": {
-     "2026-11-29": [
-      {
-       "time": "13:30",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 4",
-       "booking": "https://tickets.cinema-city.pl/api/order/1834002?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "15:50",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 4",
-       "booking": "https://tickets.cinema-city.pl/api/order/1834007?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "18:15",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 4",
-       "booking": "https://tickets.cinema-city.pl/api/order/1834012?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "20:40",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 4",
-       "booking": "https://tickets.cinema-city.pl/api/order/1834017?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "11:10",
@@ -16625,32 +17407,6 @@
      ]
     },
     "1069": {
-     "2026-11-29": [
-      {
-       "time": "14:10",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 2",
-       "booking": "https://tickets.cinema-city.pl/api/order/1833501?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "15:40",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 4",
-       "booking": "https://tickets.cinema-city.pl/api/order/1834353?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "17:50",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 5",
-       "booking": "https://tickets.cinema-city.pl/api/order/1835012?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "11:45",
@@ -16797,16 +17553,6 @@
      ]
     },
     "1075": {
-     "2026-11-29": [
-      {
-       "time": "14:00",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 7",
-       "booking": "https://tickets.cinema-city.pl/api/order/1837630?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "11:30",
@@ -16857,32 +17603,6 @@
      ]
     },
     "1079": {
-     "2026-11-29": [
-      {
-       "time": "13:50",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 13",
-       "booking": "https://tickets.cinema-city.pl/api/order/1840658?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "16:10",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 13",
-       "booking": "https://tickets.cinema-city.pl/api/order/1840664?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "18:30",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 13",
-       "booking": "https://tickets.cinema-city.pl/api/order/1840670?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "13:50",
@@ -16989,33 +17709,7 @@
      ]
     },
     "1089": {
-     "2026-11-29": [
-      {
-       "time": "13:40",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 6",
-       "booking": "https://tickets.cinema-city.pl/api/order/1833237?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "14:00",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 8",
-       "booking": "https://tickets.cinema-city.pl/api/order/1833058?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
-      {
-       "time": "11:20",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 6",
-       "booking": "https://tickets.cinema-city.pl/api/order/1833238?lang=pl",
-       "soldOut": false
-      },
       {
        "time": "13:40",
        "formats": [],
@@ -17148,16 +17842,6 @@
    ],
    "showings": {
     "1065": {
-     "2026-11-29": [
-      {
-       "time": "13:40",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 2",
-       "booking": "https://tickets.cinema-city.pl/api/order/1833525?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "13:40",
@@ -17582,16 +18266,6 @@
    ],
    "showings": {
     "1075": {
-     "2026-11-29": [
-      {
-       "time": "15:40",
-       "formats": [],
-       "lang": null,
-       "auditorium": "Sala 3",
-       "booking": "https://tickets.cinema-city.pl/api/order/1835756?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "15:40",
@@ -17634,16 +18308,6 @@
      ]
     },
     "1079": {
-     "2026-11-29": [
-      {
-       "time": "15:20",
-       "formats": [],
-       "lang": null,
-       "auditorium": "Sala 10",
-       "booking": "https://tickets.cinema-city.pl/api/order/1842090?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "15:20",
@@ -17696,16 +18360,6 @@
    ],
    "showings": {
     "1065": {
-     "2026-11-29": [
-      {
-       "time": "21:10",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 12",
-       "booking": "https://tickets.cinema-city.pl/api/order/1834823?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "21:10",
@@ -17748,16 +18402,6 @@
      ]
     },
     "1075": {
-     "2026-11-29": [
-      {
-       "time": "22:00",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 6",
-       "booking": "https://tickets.cinema-city.pl/api/order/1837111?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "22:00",
@@ -17872,32 +18516,6 @@
    ],
    "showings": {
     "1065": {
-     "2026-11-29": [
-      {
-       "time": "14:20",
-       "formats": [],
-       "lang": null,
-       "auditorium": "Sala 6",
-       "booking": "https://tickets.cinema-city.pl/api/order/1835063?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "17:10",
-       "formats": [],
-       "lang": null,
-       "auditorium": "Sala 6",
-       "booking": "https://tickets.cinema-city.pl/api/order/1835069?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "20:00",
-       "formats": [],
-       "lang": null,
-       "auditorium": "Sala 6",
-       "booking": "https://tickets.cinema-city.pl/api/order/1835075?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "11:30",
@@ -18206,32 +18824,6 @@
      ]
     },
     "1075": {
-     "2026-11-29": [
-      {
-       "time": "15:30",
-       "formats": [],
-       "lang": null,
-       "auditorium": "Sala 8",
-       "booking": "https://tickets.cinema-city.pl/api/order/1837996?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "18:20",
-       "formats": [],
-       "lang": null,
-       "auditorium": "Sala 8",
-       "booking": "https://tickets.cinema-city.pl/api/order/1838002?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "21:10",
-       "formats": [],
-       "lang": null,
-       "auditorium": "Sala 8",
-       "booking": "https://tickets.cinema-city.pl/api/order/1838008?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "12:40",
@@ -18370,32 +18962,6 @@
      ]
     },
     "1079": {
-     "2026-11-29": [
-      {
-       "time": "16:00",
-       "formats": [],
-       "lang": null,
-       "auditorium": "Sala 8",
-       "booking": "https://tickets.cinema-city.pl/api/order/1840255?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "18:50",
-       "formats": [],
-       "lang": null,
-       "auditorium": "Sala 8",
-       "booking": "https://tickets.cinema-city.pl/api/order/1840261?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "21:40",
-       "formats": [],
-       "lang": null,
-       "auditorium": "Sala 8",
-       "booking": "https://tickets.cinema-city.pl/api/order/1840267?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "10:20",
@@ -18566,40 +19132,6 @@
      ]
     },
     "1089": {
-     "2026-11-29": [
-      {
-       "time": "13:30",
-       "formats": [],
-       "lang": null,
-       "auditorium": "Sala 5",
-       "booking": "https://tickets.cinema-city.pl/api/order/1832982?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "16:15",
-       "formats": [],
-       "lang": null,
-       "auditorium": "Sala 5",
-       "booking": "https://tickets.cinema-city.pl/api/order/1832988?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "19:00",
-       "formats": [],
-       "lang": null,
-       "auditorium": "Sala 5",
-       "booking": "https://tickets.cinema-city.pl/api/order/1832994?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "21:45",
-       "formats": [],
-       "lang": null,
-       "auditorium": "Sala 5",
-       "booking": "https://tickets.cinema-city.pl/api/order/1833000?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "10:45",
@@ -18850,16 +19382,6 @@
    ],
    "showings": {
     "1065": {
-     "2026-11-29": [
-      {
-       "time": "18:00",
-       "formats": [],
-       "lang": null,
-       "auditorium": "Sala 11",
-       "booking": "https://tickets.cinema-city.pl/api/order/1804322?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "18:00",
@@ -18902,16 +19424,6 @@
      ]
     },
     "1069": {
-     "2026-11-29": [
-      {
-       "time": "18:00",
-       "formats": [],
-       "lang": null,
-       "auditorium": "Sala 4",
-       "booking": "https://tickets.cinema-city.pl/api/order/1804300?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "18:00",
@@ -18954,16 +19466,6 @@
      ]
     },
     "1075": {
-     "2026-11-29": [
-      {
-       "time": "18:00",
-       "formats": [],
-       "lang": null,
-       "auditorium": "Sala 4",
-       "booking": "https://tickets.cinema-city.pl/api/order/1804291?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "18:00",
@@ -19006,16 +19508,6 @@
      ]
     },
     "1079": {
-     "2026-11-29": [
-      {
-       "time": "18:30",
-       "formats": [],
-       "lang": null,
-       "auditorium": "Sala 3",
-       "booking": "https://tickets.cinema-city.pl/api/order/1804361?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "18:30",
@@ -19058,16 +19550,6 @@
      ]
     },
     "1089": {
-     "2026-11-29": [
-      {
-       "time": "18:30",
-       "formats": [],
-       "lang": null,
-       "auditorium": "Sala 6",
-       "booking": "https://tickets.cinema-city.pl/api/order/1804358?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "18:30",
@@ -19108,24 +19590,6 @@
    ],
    "showings": {
     "1065": {
-     "2026-11-29": [
-      {
-       "time": "18:00",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 3",
-       "booking": "https://tickets.cinema-city.pl/api/order/1833734?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "21:40",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 3",
-       "booking": "https://tickets.cinema-city.pl/api/order/1833737?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "18:00",
@@ -19200,16 +19664,6 @@
      ]
     },
     "1069": {
-     "2026-11-29": [
-      {
-       "time": "20:20",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 5",
-       "booking": "https://tickets.cinema-city.pl/api/order/1835002?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "20:20",
@@ -19252,24 +19706,6 @@
      ]
     },
     "1079": {
-     "2026-11-29": [
-      {
-       "time": "13:20",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 11",
-       "booking": "https://tickets.cinema-city.pl/api/order/1842509?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "19:10",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 11",
-       "booking": "https://tickets.cinema-city.pl/api/order/1842513?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-11-30": [
       {
        "time": "13:20",
