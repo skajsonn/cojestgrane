@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-11-30T14:32:42.362Z",
+ "generatedAt": "2026-12-01T06:12:03.840Z",
  "fullSyncAt": "2026-09-15T19:16:40.237Z",
  "user": "skajson",
  "profileUrl": "https://letterboxd.com/skajson/",
  "counts": {
-  "watched": 256,
+  "watched": 257,
   "watchlist": 55
  },
  "watched": [
@@ -1799,6 +1799,13 @@
    "year": 2025,
    "rating10": 7,
    "norm": "thunderbolts"
+  },
+  {
+   "slug": "the-fantastic-4-first-steps",
+   "title": "The Fantastic 4: First Steps",
+   "year": 2025,
+   "rating10": 7,
+   "norm": "the fantastic 4 first steps"
   }
  ],
  "watchlist": [
@@ -2134,6 +2141,16 @@
   }
  ],
  "recent": [
+  {
+   "title": "The Fantastic 4: First Steps",
+   "year": 2025,
+   "slug": "the-fantastic-4-first-steps",
+   "rating10": 7,
+   "watchedDate": "2026-11-30",
+   "rewatch": false,
+   "tmdbId": 617126,
+   "review": null
+  },
   {
    "title": "Thunderbolts*",
    "year": 2025,
@@ -2622,16 +2639,6 @@
    "watchedDate": "2024-04-19",
    "rewatch": false,
    "tmdbId": 1568430,
-   "review": null
-  },
-  {
-   "title": "Fallout",
-   "year": 2023,
-   "slug": "fallout-2023",
-   "rating10": 9,
-   "watchedDate": "2024-04-22",
-   "rewatch": false,
-   "tmdbId": 1187006,
    "review": null
   }
  ]
