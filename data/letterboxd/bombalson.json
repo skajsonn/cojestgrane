@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-09T06:13:27.187Z",
+ "generatedAt": "2026-12-10T00:26:25.828Z",
  "fullSyncAt": "2026-09-15T19:16:58.321Z",
  "user": "bombalson",
  "profileUrl": "https://letterboxd.com/bombalson/",
  "counts": {
-  "watched": 802,
+  "watched": 803,
   "watchlist": 541
  },
  "watched": [
@@ -5621,6 +5621,13 @@
    "year": 2025,
    "rating10": 4,
    "norm": "the fantastic 4 first steps"
+  },
+  {
+   "slug": "hawkeye-2021",
+   "title": "Hawkeye",
+   "year": 2021,
+   "rating10": 4,
+   "norm": "hawkeye"
   }
  ],
  "watchlist": [
@@ -8873,6 +8880,16 @@
  ],
  "recent": [
   {
+   "title": "Hawkeye",
+   "year": 2021,
+   "slug": "hawkeye-2021",
+   "rating10": 4,
+   "watchedDate": "2026-12-09",
+   "rewatch": false,
+   "tmdbId": null,
+   "review": null
+  },
+  {
    "title": "The Fantastic 4: First Steps",
    "year": 2025,
    "slug": "the-fantastic-4-first-steps",
@@ -9360,16 +9377,6 @@
    "watchedDate": "2026-08-20",
    "rewatch": true,
    "tmdbId": 284053,
-   "review": null
-  },
-  {
-   "title": "Guardians of the Galaxy Vol. 2",
-   "year": 2017,
-   "slug": "guardians-of-the-galaxy-vol-2",
-   "rating10": 6,
-   "watchedDate": "2026-08-19",
-   "rewatch": true,
-   "tmdbId": 283995,
    "review": null
   }
  ]
