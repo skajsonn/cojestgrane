@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-16T04:36:53.376Z",
+ "generatedAt": "2026-12-16T19:44:37.763Z",
  "fullSyncAt": "2026-09-15T19:17:06.136Z",
  "user": "przemekzietara",
  "profileUrl": "https://letterboxd.com/przemekzietara/",
  "counts": {
-  "watched": 543,
+  "watched": 544,
   "watchlist": 131
  },
  "watched": [
@@ -3808,6 +3808,13 @@
    "year": 2026,
    "rating10": 7,
    "norm": "dune part three"
+  },
+  {
+   "slug": "avengers-doomsday",
+   "title": "Avengers: Doomsday",
+   "year": 2026,
+   "rating10": 7,
+   "norm": "avengers doomsday"
   }
  ],
  "watchlist": [
@@ -4600,6 +4607,16 @@
  ],
  "recent": [
   {
+   "title": "Avengers: Doomsday",
+   "year": 2026,
+   "slug": "avengers-doomsday",
+   "rating10": 7,
+   "watchedDate": "2026-12-16",
+   "rewatch": false,
+   "tmdbId": 1003596,
+   "review": null
+  },
+  {
    "title": "Harry Potter and the Prisoner of Azkaban",
    "year": 2004,
    "slug": "harry-potter-and-the-prisoner-of-azkaban",
@@ -5087,16 +5104,6 @@
    "watchedDate": "2026-08-26",
    "rewatch": true,
    "tmdbId": 299537,
-   "review": null
-  },
-  {
-   "title": "Ant-Man and the Wasp",
-   "year": 2018,
-   "slug": "ant-man-and-the-wasp",
-   "rating10": 6,
-   "watchedDate": "2026-08-25",
-   "rewatch": true,
-   "tmdbId": 363088,
    "review": null
   }
  ]

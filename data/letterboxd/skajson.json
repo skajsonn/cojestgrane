@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-16T04:35:37.855Z",
+ "generatedAt": "2026-12-16T19:43:28.652Z",
  "fullSyncAt": "2026-09-15T19:16:40.237Z",
  "user": "skajson",
  "profileUrl": "https://letterboxd.com/skajson/",
  "counts": {
-  "watched": 258,
+  "watched": 260,
   "watchlist": 55
  },
  "watched": [
@@ -1813,6 +1813,20 @@
    "year": 2021,
    "rating10": 7,
    "norm": "hawkeye"
+  },
+  {
+   "slug": "avengers-doomsday",
+   "title": "Avengers: Doomsday",
+   "year": 2026,
+   "rating10": 8,
+   "norm": "avengers doomsday"
+  },
+  {
+   "slug": "dune-part-three",
+   "title": "Dune: Part Three",
+   "year": 2026,
+   "rating10": 7,
+   "norm": "dune part three"
   }
  ],
  "watchlist": [
@@ -2148,6 +2162,26 @@
   }
  ],
  "recent": [
+  {
+   "title": "Avengers: Doomsday",
+   "year": 2026,
+   "slug": "avengers-doomsday",
+   "rating10": 8,
+   "watchedDate": "2026-12-16",
+   "rewatch": false,
+   "tmdbId": 1003596,
+   "review": null
+  },
+  {
+   "title": "Dune: Part Three",
+   "year": 2026,
+   "slug": "dune-part-three",
+   "rating10": 7,
+   "watchedDate": "2026-12-16",
+   "rewatch": false,
+   "tmdbId": 1170608,
+   "review": null
+  },
   {
    "title": "Hawkeye",
    "year": 2021,
@@ -2626,26 +2660,6 @@
    "watchedDate": "2022-12-14",
    "rewatch": false,
    "tmdbId": null,
-   "review": null
-  },
-  {
-   "title": "The Last of Us",
-   "year": 2022,
-   "slug": "the-last-of-us-2022",
-   "rating10": 8,
-   "watchedDate": "2023-03-14",
-   "rewatch": false,
-   "tmdbId": 1405932,
-   "review": null
-  },
-  {
-   "title": "Skepta: Top Boy",
-   "year": 2015,
-   "slug": "skepta-top-boy",
-   "rating10": 9,
-   "watchedDate": "2024-03-25",
-   "rewatch": false,
-   "tmdbId": 1568430,
    "review": null
   }
  ]

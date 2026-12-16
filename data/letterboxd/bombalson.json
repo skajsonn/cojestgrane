@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-16T04:36:27.925Z",
+ "generatedAt": "2026-12-16T19:44:07.350Z",
  "fullSyncAt": "2026-09-15T19:16:58.321Z",
  "user": "bombalson",
  "profileUrl": "https://letterboxd.com/bombalson/",
  "counts": {
-  "watched": 803,
+  "watched": 804,
   "watchlist": 541
  },
  "watched": [
@@ -5628,6 +5628,13 @@
    "year": 2021,
    "rating10": 4,
    "norm": "hawkeye"
+  },
+  {
+   "slug": "avengers-doomsday",
+   "title": "Avengers: Doomsday",
+   "year": 2026,
+   "rating10": 7,
+   "norm": "avengers doomsday"
   }
  ],
  "watchlist": [
@@ -8880,6 +8887,16 @@
  ],
  "recent": [
   {
+   "title": "Avengers: Doomsday",
+   "year": 2026,
+   "slug": "avengers-doomsday",
+   "rating10": 7,
+   "watchedDate": "2026-12-16",
+   "rewatch": false,
+   "tmdbId": 1003596,
+   "review": null
+  },
+  {
    "title": "Hawkeye",
    "year": 2021,
    "slug": "hawkeye-2021",
@@ -9367,16 +9384,6 @@
    "watchedDate": "2026-08-20",
    "rewatch": false,
    "tmdbId": null,
-   "review": null
-  },
-  {
-   "title": "Thor: Ragnarok",
-   "year": 2017,
-   "slug": "thor-ragnarok",
-   "rating10": 7,
-   "watchedDate": "2026-08-20",
-   "rewatch": true,
-   "tmdbId": 284053,
    "review": null
   }
  ]
