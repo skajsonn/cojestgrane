@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-15T07:07:38.196Z",
+ "generatedAt": "2026-12-16T04:36:53.376Z",
  "fullSyncAt": "2026-09-15T19:17:06.136Z",
  "user": "przemekzietara",
  "profileUrl": "https://letterboxd.com/przemekzietara/",
  "counts": {
-  "watched": 542,
+  "watched": 543,
   "watchlist": 131
  },
  "watched": [
@@ -3801,6 +3801,13 @@
    "year": 2000,
    "rating10": 7,
    "norm": "x men"
+  },
+  {
+   "slug": "dune-part-three",
+   "title": "Dune: Part Three",
+   "year": 2026,
+   "rating10": 7,
+   "norm": "dune part three"
   }
  ],
  "watchlist": [
@@ -4593,6 +4600,26 @@
  ],
  "recent": [
   {
+   "title": "Harry Potter and the Prisoner of Azkaban",
+   "year": 2004,
+   "slug": "harry-potter-and-the-prisoner-of-azkaban",
+   "rating10": 8,
+   "watchedDate": "2026-12-15",
+   "rewatch": true,
+   "tmdbId": 673,
+   "review": null
+  },
+  {
+   "title": "Dune: Part Three",
+   "year": 2026,
+   "slug": "dune-part-three",
+   "rating10": 7,
+   "watchedDate": "2026-12-15",
+   "rewatch": false,
+   "tmdbId": 1170608,
+   "review": null
+  },
+  {
    "title": "Harry Potter and the Chamber of Secrets",
    "year": 2002,
    "slug": "harry-potter-and-the-chamber-of-secrets",
@@ -5070,26 +5097,6 @@
    "watchedDate": "2026-08-25",
    "rewatch": true,
    "tmdbId": 363088,
-   "review": null
-  },
-  {
-   "title": "Avengers: Infinity War",
-   "year": 2018,
-   "slug": "avengers-infinity-war",
-   "rating10": 9,
-   "watchedDate": "2026-08-23",
-   "rewatch": true,
-   "tmdbId": 299536,
-   "review": null
-  },
-  {
-   "title": "Black Panther",
-   "year": 2018,
-   "slug": "black-panther",
-   "rating10": 8,
-   "watchedDate": "2026-08-20",
-   "rewatch": true,
-   "tmdbId": 284054,
    "review": null
   }
  ]
