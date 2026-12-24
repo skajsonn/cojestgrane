@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-24T11:00:04.733Z",
+ "generatedAt": "2026-12-24T20:55:36.921Z",
  "fullSyncAt": "2026-09-15T19:17:06.136Z",
  "user": "przemekzietara",
  "profileUrl": "https://letterboxd.com/przemekzietara/",
  "counts": {
-  "watched": 544,
+  "watched": 545,
   "watchlist": 131
  },
  "watched": [
@@ -3815,6 +3815,13 @@
    "year": 2026,
    "rating10": 7,
    "norm": "avengers doomsday"
+  },
+  {
+   "slug": "shrek-the-halls",
+   "title": "Shrek the Halls",
+   "year": 2007,
+   "rating10": 7,
+   "norm": "shrek the halls"
   }
  ],
  "watchlist": [
@@ -4607,6 +4614,16 @@
  ],
  "recent": [
   {
+   "title": "Shrek the Halls",
+   "year": 2007,
+   "slug": "shrek-the-halls",
+   "rating10": 7,
+   "watchedDate": "2026-12-24",
+   "rewatch": false,
+   "tmdbId": 13394,
+   "review": null
+  },
+  {
    "title": "The Guardians of the Galaxy Holiday Special",
    "year": 2022,
    "slug": "the-guardians-of-the-galaxy-holiday-special",
@@ -4694,16 +4711,6 @@
    "watchedDate": "2026-12-10",
    "rewatch": false,
    "tmdbId": 36657,
-   "review": null
-  },
-  {
-   "title": "The Social Reckoning",
-   "year": 2026,
-   "slug": "the-social-reckoning",
-   "rating10": 3,
-   "watchedDate": "2026-12-09",
-   "rewatch": false,
-   "tmdbId": 1281331,
    "review": null
   }
  ]
