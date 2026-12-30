@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-30T11:18:56.982Z",
+ "generatedAt": "2026-12-30T21:44:09.063Z",
  "fullSyncAt": "2026-09-15T19:16:40.237Z",
  "user": "skajson",
  "profileUrl": "https://letterboxd.com/skajson/",
  "counts": {
-  "watched": 260,
+  "watched": 261,
   "watchlist": 55
  },
  "watched": [
@@ -1827,6 +1827,13 @@
    "year": 2026,
    "rating10": 7,
    "norm": "dune part three"
+  },
+  {
+   "slug": "silent-night-2026-3",
+   "title": "Silent Night",
+   "year": 2026,
+   "rating10": 9,
+   "norm": "silent night"
   }
  ],
  "watchlist": [
@@ -2163,6 +2170,16 @@
  ],
  "recent": [
   {
+   "title": "Silent Night",
+   "year": 2026,
+   "slug": "silent-night-2026-3",
+   "rating10": 9,
+   "watchedDate": "2026-12-30",
+   "rewatch": false,
+   "tmdbId": null,
+   "review": null
+  },
+  {
    "title": "Avengers: Doomsday",
    "year": 2026,
    "slug": "avengers-doomsday",
@@ -2250,16 +2267,6 @@
    "watchedDate": "2026-10-16",
    "rewatch": false,
    "tmdbId": null,
-   "review": null
-  },
-  {
-   "title": "Guardians of the Galaxy Vol. 3",
-   "year": 2023,
-   "slug": "guardians-of-the-galaxy-vol-3",
-   "rating10": 10,
-   "watchedDate": "2026-10-10",
-   "rewatch": true,
-   "tmdbId": 447365,
    "review": null
   }
  ]
