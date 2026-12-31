@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-30T21:43:13.289Z",
- "today": "2026-12-30",
+ "generatedAt": "2026-12-31T01:58:55.927Z",
+ "today": "2026-12-31",
  "cinemas": [
   {
    "id": "1065",
@@ -1831,16 +1831,6 @@
    ],
    "showings": {
     "1065": {
-     "2026-12-30": [
-      {
-       "time": "22:50",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 6",
-       "booking": "https://tickets.cinema-city.pl/api/order/1889946?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-12-31": [
       {
        "time": "10:10",
@@ -2708,14 +2698,6 @@
        "lang": "subbed",
        "auditorium": "Sala 7",
        "booking": "https://tickets.cinema-city.pl/api/order/1893188?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "14:30",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 5",
-       "booking": "https://tickets.cinema-city.pl/api/order/1893115?lang=pl",
        "soldOut": false
       },
       {
@@ -6283,18 +6265,6 @@
    ],
    "showings": {
     "1065": {
-     "2026-12-30": [
-      {
-       "time": "23:00",
-       "formats": [
-        "imax"
-       ],
-       "lang": "subbed",
-       "auditorium": "Imax",
-       "booking": "https://tickets.cinema-city.pl/api/order/1881091?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-12-31": [
       {
        "time": "09:00",
@@ -8777,59 +8747,6 @@
    "originalTitle": "Dune: Part Three",
    "firstSeen": "2026-11-10",
    "status": "new"
-  },
-  {
-   "id": "8346s2r",
-   "title": "Dzika noc 2",
-   "year": "2026",
-   "releaseDate": "2026-12-04",
-   "length": 110,
-   "poster": "https://www.cinema-city.pl/xmedia-cw/repo/feats/posters/8346S2R.jpg",
-   "trailer": "https://www.youtube.com/watch?v=1LPEGB7Y-ZE",
-   "link": "https://www.cinema-city.pl/filmy/dzika-noc-2/8346s2r",
-   "genres": [
-    "action",
-    "comedy"
-   ],
-   "formats": [
-    "2d"
-   ],
-   "showings": {
-    "1089": {
-     "2026-12-30": [
-      {
-       "time": "22:30",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 4",
-       "booking": "https://tickets.cinema-city.pl/api/order/1888197?lang=pl",
-       "soldOut": false
-      }
-     ]
-    }
-   },
-   "tmdb": {
-    "id": 1078446,
-    "originalTitle": "Violent Night 2",
-    "title": "Dzika noc 2",
-    "overview": null,
-    "voteAverage": 7.3,
-    "voteCount": 5,
-    "releaseDate": "2026-12-02",
-    "genres": [
-     "akcja",
-     "komedia"
-    ],
-    "poster": "https://image.tmdb.org/t/p/w500/3yG1gcbTUFueYZh5NE0ReLRAe6U.jpg",
-    "backdrop": "https://image.tmdb.org/t/p/w780/uaxJlZLq5ghEimDhYNrU1w5YA1i.jpg"
-   },
-   "lbSlug": null,
-   "lbTitle": null,
-   "lbRating": null,
-   "lbRatingCount": 0,
-   "originalTitle": "Violent Night 2",
-   "firstSeen": "2026-12-02",
-   "status": "regular"
   },
   {
    "id": "8743o2r",
@@ -11425,6 +11342,14 @@
        "soldOut": false
       },
       {
+       "time": "14:20",
+       "formats": [],
+       "lang": "dubbed",
+       "auditorium": "Sala 5",
+       "booking": "https://tickets.cinema-city.pl/api/order/1906682?lang=pl",
+       "soldOut": false
+      },
+      {
        "time": "14:40",
        "formats": [],
        "lang": "subbed",
@@ -12067,16 +11992,6 @@
      ]
     },
     "1079": {
-     "2026-12-30": [
-      {
-       "time": "22:30",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 9",
-       "booking": "https://tickets.cinema-city.pl/api/order/1888772?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2026-12-31": [
       {
        "time": "10:10",
@@ -17156,16 +17071,6 @@
    ],
    "showings": {
     "1075": {
-     "2026-12-30": [
-      {
-       "time": "22:30",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 7",
-       "booking": "https://tickets.cinema-city.pl/api/order/1885772?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-01": [
       {
        "time": "22:00",
