@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T11:53:31.716Z",
+ "generatedAt": "2027-01-01T21:51:37.167Z",
  "today": "2027-01-01",
  "cinemas": [
   {
@@ -34,106 +34,6 @@
   }
  ],
  "films": [
-  {
-   "id": "8745o2r",
-   "title": "Adam",
-   "year": "2026",
-   "releaseDate": "2027-01-22",
-   "length": 110,
-   "poster": "https://www.cinema-city.pl/xmedia-cw/repo/feats/posters/8745O2R.jpg",
-   "trailer": "https://www.youtube.com/watch?v=SgvSlOk7gww",
-   "link": "https://www.cinema-city.pl/filmy/adam/8745o2r",
-   "genres": [
-    "biography"
-   ],
-   "formats": [
-    "2d"
-   ],
-   "showings": {
-    "1065": {
-     "2027-01-01": [
-      {
-       "time": "18:00",
-       "formats": [],
-       "lang": null,
-       "auditorium": "Sala 3",
-       "booking": "https://tickets.cinema-city.pl/api/order/1860368?lang=pl",
-       "soldOut": false
-      }
-     ]
-    },
-    "1069": {
-     "2027-01-01": [
-      {
-       "time": "18:00",
-       "formats": [],
-       "lang": null,
-       "auditorium": "Sala 4",
-       "booking": "https://tickets.cinema-city.pl/api/order/1860223?lang=pl",
-       "soldOut": false
-      }
-     ]
-    },
-    "1075": {
-     "2027-01-01": [
-      {
-       "time": "18:00",
-       "formats": [],
-       "lang": null,
-       "auditorium": "Sala 4",
-       "booking": "https://tickets.cinema-city.pl/api/order/1860224?lang=pl",
-       "soldOut": false
-      }
-     ]
-    },
-    "1079": {
-     "2027-01-01": [
-      {
-       "time": "18:30",
-       "formats": [],
-       "lang": null,
-       "auditorium": "Sala 3",
-       "booking": "https://tickets.cinema-city.pl/api/order/1860249?lang=pl",
-       "soldOut": false
-      }
-     ]
-    },
-    "1089": {
-     "2027-01-01": [
-      {
-       "time": "18:30",
-       "formats": [],
-       "lang": null,
-       "auditorium": "Sala 6",
-       "booking": "https://tickets.cinema-city.pl/api/order/1860277?lang=pl",
-       "soldOut": false
-      }
-     ]
-    }
-   },
-   "tmdb": {
-    "id": 1734279,
-    "originalTitle": "Adam + I",
-    "title": "Adam + I",
-    "overview": null,
-    "voteAverage": 0,
-    "voteCount": 0,
-    "releaseDate": "2026-05-16",
-    "genres": [
-     "dramat",
-     "sci-fi"
-    ],
-    "poster": null,
-    "backdrop": null
-   },
-   "lbSlug": null,
-   "lbTitle": null,
-   "lbRating": null,
-   "lbRatingCount": 0,
-   "originalTitle": "Adam + I",
-   "firstSeen": "2026-12-03",
-   "status": "upcoming"
-  },
   {
    "id": "8658o2r",
    "title": "André Rieu. Pada śnieg!",
@@ -238,24 +138,6 @@
    ],
    "showings": {
     "1065": {
-     "2027-01-01": [
-      {
-       "time": "13:50",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 9",
-       "booking": "https://tickets.cinema-city.pl/api/order/1882024?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "16:10",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 9",
-       "booking": "https://tickets.cinema-city.pl/api/order/1882023?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "13:50",
@@ -438,24 +320,6 @@
      ]
     },
     "1069": {
-     "2027-01-01": [
-      {
-       "time": "13:50",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 6",
-       "booking": "https://tickets.cinema-city.pl/api/order/1882006?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "16:10",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 6",
-       "booking": "https://tickets.cinema-city.pl/api/order/1882007?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "13:50",
@@ -638,24 +502,6 @@
      ]
     },
     "1075": {
-     "2027-01-01": [
-      {
-       "time": "13:50",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 6",
-       "booking": "https://tickets.cinema-city.pl/api/order/1882091?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "16:10",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 6",
-       "booking": "https://tickets.cinema-city.pl/api/order/1882093?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "13:50",
@@ -790,24 +636,6 @@
      ]
     },
     "1079": {
-     "2027-01-01": [
-      {
-       "time": "13:20",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 7",
-       "booking": "https://tickets.cinema-city.pl/api/order/1882231?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "15:40",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 7",
-       "booking": "https://tickets.cinema-city.pl/api/order/1882232?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "13:20",
@@ -990,24 +818,6 @@
      ]
     },
     "1089": {
-     "2027-01-01": [
-      {
-       "time": "13:20",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 3",
-       "booking": "https://tickets.cinema-city.pl/api/order/1881939?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "15:40",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 3",
-       "booking": "https://tickets.cinema-city.pl/api/order/1881938?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "13:20",
@@ -1231,21 +1041,10 @@
     "comedy"
    ],
    "formats": [
-    "2d",
-    "laser-barco"
+    "2d"
    ],
    "showings": {
     "1065": {
-     "2027-01-01": [
-      {
-       "time": "17:50",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 8",
-       "booking": "https://tickets.cinema-city.pl/api/order/1900667?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "14:50",
@@ -1324,16 +1123,6 @@
      ]
     },
     "1069": {
-     "2027-01-01": [
-      {
-       "time": "15:30",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 10",
-       "booking": "https://tickets.cinema-city.pl/api/order/1903947?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "10:45",
@@ -1444,16 +1233,6 @@
      ]
     },
     "1075": {
-     "2027-01-01": [
-      {
-       "time": "15:40",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 4",
-       "booking": "https://tickets.cinema-city.pl/api/order/1898222?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "14:10",
@@ -1610,18 +1389,6 @@
      ]
     },
     "1089": {
-     "2027-01-01": [
-      {
-       "time": "13:10",
-       "formats": [
-        "laser-barco"
-       ],
-       "lang": "dubbed",
-       "auditorium": "Sala 1",
-       "booking": "https://tickets.cinema-city.pl/api/order/1899296?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "11:10",
@@ -1731,80 +1498,6 @@
    ],
    "showings": {
     "1065": {
-     "2027-01-01": [
-      {
-       "time": "13:00",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 6",
-       "booking": "https://tickets.cinema-city.pl/api/order/1899660?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "14:10",
-       "formats": [
-        "laser-barco"
-       ],
-       "lang": "subbed",
-       "auditorium": "Sala 1",
-       "booking": "https://tickets.cinema-city.pl/api/order/1894944?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "15:10",
-       "formats": [
-        "3d"
-       ],
-       "lang": "subbed",
-       "auditorium": "Sala 2",
-       "booking": "https://tickets.cinema-city.pl/api/order/1895498?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "16:20",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 6",
-       "booking": "https://tickets.cinema-city.pl/api/order/1899671?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "17:30",
-       "formats": [
-        "laser-barco"
-       ],
-       "lang": "subbed",
-       "auditorium": "Sala 1",
-       "booking": "https://tickets.cinema-city.pl/api/order/1894953?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "19:40",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 6",
-       "booking": "https://tickets.cinema-city.pl/api/order/1899676?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "20:50",
-       "formats": [
-        "laser-barco"
-       ],
-       "lang": "subbed",
-       "auditorium": "Sala 1",
-       "booking": "https://tickets.cinema-city.pl/api/order/1894958?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "21:20",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 9",
-       "booking": "https://tickets.cinema-city.pl/api/order/1901499?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "10:30",
@@ -2443,56 +2136,6 @@
      ]
     },
     "1069": {
-     "2027-01-01": [
-      {
-       "time": "13:30",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 2",
-       "booking": "https://tickets.cinema-city.pl/api/order/1897066?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "15:15",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 7",
-       "booking": "https://tickets.cinema-city.pl/api/order/1902145?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "16:45",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 2",
-       "booking": "https://tickets.cinema-city.pl/api/order/1897218?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "18:30",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 7",
-       "booking": "https://tickets.cinema-city.pl/api/order/1902186?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "20:00",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 2",
-       "booking": "https://tickets.cinema-city.pl/api/order/1897226?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "21:45",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 7",
-       "booking": "https://tickets.cinema-city.pl/api/order/1902190?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "10:15",
@@ -2859,32 +2502,6 @@
      ]
     },
     "1075": {
-     "2027-01-01": [
-      {
-       "time": "13:20",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 8",
-       "booking": "https://tickets.cinema-city.pl/api/order/1903245?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "16:40",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 8",
-       "booking": "https://tickets.cinema-city.pl/api/order/1903247?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "20:00",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 8",
-       "booking": "https://tickets.cinema-city.pl/api/order/1903252?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "10:00",
@@ -3123,94 +2740,6 @@
      ]
     },
     "1079": {
-     "2027-01-01": [
-      {
-       "time": "13:20",
-       "formats": [
-        "laser-barco"
-       ],
-       "lang": "subbed",
-       "auditorium": "Sala 4",
-       "booking": "https://tickets.cinema-city.pl/api/order/1897913?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "13:20",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 13",
-       "booking": "https://tickets.cinema-city.pl/api/order/1902181?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "15:30",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 12",
-       "booking": "https://tickets.cinema-city.pl/api/order/1901969?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "16:30",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 13",
-       "booking": "https://tickets.cinema-city.pl/api/order/1902184?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "16:40",
-       "formats": [
-        "laser-barco"
-       ],
-       "lang": "subbed",
-       "auditorium": "Sala 4",
-       "booking": "https://tickets.cinema-city.pl/api/order/1897917?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "18:40",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 12",
-       "booking": "https://tickets.cinema-city.pl/api/order/1901983?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "19:50",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 13",
-       "booking": "https://tickets.cinema-city.pl/api/order/1902188?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "20:00",
-       "formats": [
-        "laser-barco"
-       ],
-       "lang": "subbed",
-       "auditorium": "Sala 4",
-       "booking": "https://tickets.cinema-city.pl/api/order/1897928?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "20:40",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 7",
-       "booking": "https://tickets.cinema-city.pl/api/order/1899385?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "22:00",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 12",
-       "booking": "https://tickets.cinema-city.pl/api/order/1902019?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "10:00",
@@ -3921,58 +3450,6 @@
      ]
     },
     "1089": {
-     "2027-01-01": [
-      {
-       "time": "13:15",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 5",
-       "booking": "https://tickets.cinema-city.pl/api/order/1901968?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "15:00",
-       "formats": [
-        "3d"
-       ],
-       "lang": "dubbed",
-       "auditorium": "Sala 4",
-       "booking": "https://tickets.cinema-city.pl/api/order/1901383?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "16:30",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 5",
-       "booking": "https://tickets.cinema-city.pl/api/order/1902116?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "18:15",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 4",
-       "booking": "https://tickets.cinema-city.pl/api/order/1901563?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "19:45",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 5",
-       "booking": "https://tickets.cinema-city.pl/api/order/1902141?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "21:30",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 4",
-       "booking": "https://tickets.cinema-city.pl/api/order/1901661?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "11:50",
@@ -4324,16 +3801,6 @@
    ],
    "showings": {
     "1079": {
-     "2027-01-01": [
-      {
-       "time": "21:10",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 3",
-       "booking": "https://tickets.cinema-city.pl/api/order/1896955?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "21:10",
@@ -4438,16 +3905,6 @@
    ],
    "showings": {
     "1065": {
-     "2027-01-01": [
-      {
-       "time": "13:40",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 2",
-       "booking": "https://tickets.cinema-city.pl/api/order/1895639?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "10:20",
@@ -4620,16 +4077,6 @@
      ]
     },
     "1079": {
-     "2027-01-01": [
-      {
-       "time": "13:00",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 11",
-       "booking": "https://tickets.cinema-city.pl/api/order/1901931?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "10:30",
@@ -4747,24 +4194,6 @@
    ],
    "showings": {
     "1065": {
-     "2027-01-01": [
-      {
-       "time": "18:30",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 2",
-       "booking": "https://tickets.cinema-city.pl/api/order/1895131?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "21:15",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 2",
-       "booking": "https://tickets.cinema-city.pl/api/order/1895167?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "18:30",
@@ -4875,16 +4304,6 @@
      ]
     },
     "1089": {
-     "2027-01-01": [
-      {
-       "time": "19:20",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 8",
-       "booking": "https://tickets.cinema-city.pl/api/order/1903952?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "19:20",
@@ -5137,16 +4556,6 @@
    ],
    "showings": {
     "1065": {
-     "2027-01-01": [
-      {
-       "time": "20:30",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 10",
-       "booking": "https://tickets.cinema-city.pl/api/order/1901880?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "20:30",
@@ -5209,16 +4618,6 @@
      ]
     },
     "1069": {
-     "2027-01-01": [
-      {
-       "time": "21:40",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 8",
-       "booking": "https://tickets.cinema-city.pl/api/order/1902902?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "13:20",
@@ -5313,16 +4712,6 @@
      ]
     },
     "1075": {
-     "2027-01-01": [
-      {
-       "time": "21:20",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 6",
-       "booking": "https://tickets.cinema-city.pl/api/order/1900366?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "21:20",
@@ -5401,16 +4790,6 @@
      ]
     },
     "1079": {
-     "2027-01-01": [
-      {
-       "time": "13:30",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 1",
-       "booking": "https://tickets.cinema-city.pl/api/order/1896332?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "13:30",
@@ -5473,16 +4852,6 @@
      ]
     },
     "1089": {
-     "2027-01-01": [
-      {
-       "time": "22:00",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 8",
-       "booking": "https://tickets.cinema-city.pl/api/order/1904009?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "22:00",
@@ -5592,76 +4961,6 @@
    "showings": {
     "1065": {
      "2027-01-01": [
-      {
-       "time": "13:15",
-       "formats": [
-        "imax"
-       ],
-       "lang": "subbed",
-       "auditorium": "Imax",
-       "booking": "https://tickets.cinema-city.pl/api/order/1903111?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "14:30",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 3",
-       "booking": "https://tickets.cinema-city.pl/api/order/1896257?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "14:50",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 4",
-       "booking": "https://tickets.cinema-city.pl/api/order/1897242?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "16:30",
-       "formats": [
-        "imax"
-       ],
-       "lang": "subbed",
-       "auditorium": "Imax",
-       "booking": "https://tickets.cinema-city.pl/api/order/1903124?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "18:10",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 4",
-       "booking": "https://tickets.cinema-city.pl/api/order/1897209?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "19:45",
-       "formats": [
-        "imax"
-       ],
-       "lang": "subbed",
-       "auditorium": "Imax",
-       "booking": "https://tickets.cinema-city.pl/api/order/1903154?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "20:40",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 3",
-       "booking": "https://tickets.cinema-city.pl/api/order/1896293?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "21:30",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 4",
-       "booking": "https://tickets.cinema-city.pl/api/order/1897228?lang=pl",
-       "soldOut": false
-      },
       {
        "time": "23:00",
        "formats": [
@@ -6347,56 +5646,6 @@
      ]
     },
     "1069": {
-     "2027-01-01": [
-      {
-       "time": "13:45",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 1",
-       "booking": "https://tickets.cinema-city.pl/api/order/1895726?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "15:00",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 9",
-       "booking": "https://tickets.cinema-city.pl/api/order/1903152?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "17:00",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 1",
-       "booking": "https://tickets.cinema-city.pl/api/order/1895762?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "18:15",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 9",
-       "booking": "https://tickets.cinema-city.pl/api/order/1903188?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "20:15",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 1",
-       "booking": "https://tickets.cinema-city.pl/api/order/1895787?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "21:30",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 9",
-       "booking": "https://tickets.cinema-city.pl/api/order/1903191?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "10:30",
@@ -6747,32 +5996,6 @@
      ]
     },
     "1075": {
-     "2027-01-01": [
-      {
-       "time": "14:20",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 5",
-       "booking": "https://tickets.cinema-city.pl/api/order/1899212?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "17:40",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 5",
-       "booking": "https://tickets.cinema-city.pl/api/order/1899218?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "21:00",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 5",
-       "booking": "https://tickets.cinema-city.pl/api/order/1899225?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "11:00",
@@ -7027,62 +6250,6 @@
      ]
     },
     "1079": {
-     "2027-01-01": [
-      {
-       "time": "14:00",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 2",
-       "booking": "https://tickets.cinema-city.pl/api/order/1896503?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "15:30",
-       "formats": [
-        "laser-barco"
-       ],
-       "lang": "subbed",
-       "auditorium": "Sala 5",
-       "booking": "https://tickets.cinema-city.pl/api/order/1898192?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "17:15",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 2",
-       "booking": "https://tickets.cinema-city.pl/api/order/1896510?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "18:45",
-       "formats": [
-        "laser-barco"
-       ],
-       "lang": "subbed",
-       "auditorium": "Sala 5",
-       "booking": "https://tickets.cinema-city.pl/api/order/1898201?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "20:30",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 2",
-       "booking": "https://tickets.cinema-city.pl/api/order/1896517?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "22:00",
-       "formats": [
-        "laser-barco"
-       ],
-       "lang": "subbed",
-       "auditorium": "Sala 5",
-       "booking": "https://tickets.cinema-city.pl/api/order/1898205?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "10:10",
@@ -7577,38 +6744,6 @@
      ]
     },
     "1089": {
-     "2027-01-01": [
-      {
-       "time": "15:20",
-       "formats": [
-        "laser-barco"
-       ],
-       "lang": "subbed",
-       "auditorium": "Sala 1",
-       "booking": "https://tickets.cinema-city.pl/api/order/1899190?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "18:30",
-       "formats": [
-        "laser-barco"
-       ],
-       "lang": "subbed",
-       "auditorium": "Sala 1",
-       "booking": "https://tickets.cinema-city.pl/api/order/1899195?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "21:40",
-       "formats": [
-        "laser-barco"
-       ],
-       "lang": "subbed",
-       "auditorium": "Sala 1",
-       "booking": "https://tickets.cinema-city.pl/api/order/1899197?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "12:10",
@@ -8486,14 +7621,6 @@
     "1065": {
      "2027-01-01": [
       {
-       "time": "17:00",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 11",
-       "booking": "https://tickets.cinema-city.pl/api/order/1902259?lang=pl",
-       "soldOut": false
-      },
-      {
        "time": "22:40",
        "formats": [],
        "lang": "subbed",
@@ -8660,16 +7787,6 @@
      ]
     },
     "1069": {
-     "2027-01-01": [
-      {
-       "time": "16:00",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 8",
-       "booking": "https://tickets.cinema-city.pl/api/order/1902889?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "12:10",
@@ -8780,24 +7897,6 @@
      ]
     },
     "1075": {
-     "2027-01-01": [
-      {
-       "time": "13:00",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 4",
-       "booking": "https://tickets.cinema-city.pl/api/order/1898203?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "15:20",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 2",
-       "booking": "https://tickets.cinema-city.pl/api/order/1895853?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "11:10",
@@ -8892,32 +7991,6 @@
      ]
     },
     "1079": {
-     "2027-01-01": [
-      {
-       "time": "15:00",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 8",
-       "booking": "https://tickets.cinema-city.pl/api/order/1900371?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "17:40",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 8",
-       "booking": "https://tickets.cinema-city.pl/api/order/1900377?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "20:20",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 8",
-       "booking": "https://tickets.cinema-city.pl/api/order/1900389?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "15:00",
@@ -9289,16 +8362,6 @@
    ],
    "showings": {
     "1065": {
-     "2027-01-01": [
-      {
-       "time": "13:00",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 10",
-       "booking": "https://tickets.cinema-city.pl/api/order/1902149?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "10:20",
@@ -9409,16 +8472,6 @@
      ]
     },
     "1069": {
-     "2027-01-01": [
-      {
-       "time": "13:00",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 10",
-       "booking": "https://tickets.cinema-city.pl/api/order/1903942?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "12:30",
@@ -9489,16 +8542,6 @@
      ]
     },
     "1079": {
-     "2027-01-01": [
-      {
-       "time": "13:00",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 12",
-       "booking": "https://tickets.cinema-city.pl/api/order/1902037?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "10:20",
@@ -9695,16 +8738,6 @@
    ],
    "showings": {
     "1065": {
-     "2027-01-01": [
-      {
-       "time": "20:10",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 8",
-       "booking": "https://tickets.cinema-city.pl/api/order/1900871?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "20:10",
@@ -9937,48 +8970,6 @@
    ],
    "showings": {
     "1065": {
-     "2027-01-01": [
-      {
-       "time": "13:45",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 5",
-       "booking": "https://tickets.cinema-city.pl/api/order/1898959?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "15:30",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 10",
-       "booking": "https://tickets.cinema-city.pl/api/order/1901985?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "16:30",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 5",
-       "booking": "https://tickets.cinema-city.pl/api/order/1898822?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "19:15",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 5",
-       "booking": "https://tickets.cinema-city.pl/api/order/1898982?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "22:00",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 5",
-       "booking": "https://tickets.cinema-city.pl/api/order/1898987?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "10:20",
@@ -10329,40 +9320,6 @@
      ]
     },
     "1069": {
-     "2027-01-01": [
-      {
-       "time": "13:45",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 3",
-       "booking": "https://tickets.cinema-city.pl/api/order/1897967?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "16:30",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 3",
-       "booking": "https://tickets.cinema-city.pl/api/order/1898039?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "19:15",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 3",
-       "booking": "https://tickets.cinema-city.pl/api/order/1898115?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "22:00",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 3",
-       "booking": "https://tickets.cinema-city.pl/api/order/1898117?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "11:00",
@@ -10633,40 +9590,6 @@
      ]
     },
     "1075": {
-     "2027-01-01": [
-      {
-       "time": "13:40",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 1",
-       "booking": "https://tickets.cinema-city.pl/api/order/1895437?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "16:30",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 1",
-       "booking": "https://tickets.cinema-city.pl/api/order/1895456?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "19:15",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 1",
-       "booking": "https://tickets.cinema-city.pl/api/order/1895476?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "22:00",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 1",
-       "booking": "https://tickets.cinema-city.pl/api/order/1895480?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "10:50",
@@ -10929,48 +9852,6 @@
      ]
     },
     "1079": {
-     "2027-01-01": [
-      {
-       "time": "13:40",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 3",
-       "booking": "https://tickets.cinema-city.pl/api/order/1896889?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "14:15",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 9",
-       "booking": "https://tickets.cinema-city.pl/api/order/1900866?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "17:00",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 9",
-       "booking": "https://tickets.cinema-city.pl/api/order/1900872?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "19:45",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 9",
-       "booking": "https://tickets.cinema-city.pl/api/order/1900880?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "22:30",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 9",
-       "booking": "https://tickets.cinema-city.pl/api/order/1900893?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "10:30",
@@ -11321,40 +10202,6 @@
      ]
     },
     "1089": {
-     "2027-01-01": [
-      {
-       "time": "13:30",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 2",
-       "booking": "https://tickets.cinema-city.pl/api/order/1899682?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "16:15",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 2",
-       "booking": "https://tickets.cinema-city.pl/api/order/1899685?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "19:00",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 2",
-       "booking": "https://tickets.cinema-city.pl/api/order/1899749?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "21:45",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 2",
-       "booking": "https://tickets.cinema-city.pl/api/order/1899751?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "10:40",
@@ -11675,40 +10522,6 @@
    ],
    "showings": {
     "1065": {
-     "2027-01-01": [
-      {
-       "time": "13:10",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 7",
-       "booking": "https://tickets.cinema-city.pl/api/order/1899907?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "16:10",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 7",
-       "booking": "https://tickets.cinema-city.pl/api/order/1899913?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "19:10",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 7",
-       "booking": "https://tickets.cinema-city.pl/api/order/1899923?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "22:10",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 7",
-       "booking": "https://tickets.cinema-city.pl/api/order/1899930?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "10:10",
@@ -11963,40 +10776,6 @@
      ]
     },
     "1069": {
-     "2027-01-01": [
-      {
-       "time": "13:00",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 8",
-       "booking": "https://tickets.cinema-city.pl/api/order/1902788?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "14:50",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 5",
-       "booking": "https://tickets.cinema-city.pl/api/order/1899209?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "18:40",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 8",
-       "booking": "https://tickets.cinema-city.pl/api/order/1902831?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "21:10",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 6",
-       "booking": "https://tickets.cinema-city.pl/api/order/1900248?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "10:50",
@@ -12251,32 +11030,6 @@
      ]
     },
     "1075": {
-     "2027-01-01": [
-      {
-       "time": "13:00",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 3",
-       "booking": "https://tickets.cinema-city.pl/api/order/1897508?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "16:00",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 3",
-       "booking": "https://tickets.cinema-city.pl/api/order/1897586?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "19:00",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 3",
-       "booking": "https://tickets.cinema-city.pl/api/order/1897599?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "10:00",
@@ -12483,48 +11236,6 @@
      ]
     },
     "1079": {
-     "2027-01-01": [
-      {
-       "time": "13:00",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 6",
-       "booking": "https://tickets.cinema-city.pl/api/order/1898469?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "16:00",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 6",
-       "booking": "https://tickets.cinema-city.pl/api/order/1898473?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "19:00",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 6",
-       "booking": "https://tickets.cinema-city.pl/api/order/1898510?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "22:00",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 1",
-       "booking": "https://tickets.cinema-city.pl/api/order/1896276?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "22:00",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 6",
-       "booking": "https://tickets.cinema-city.pl/api/order/1898514?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "11:10",
@@ -12779,24 +11490,6 @@
      ]
     },
     "1089": {
-     "2027-01-01": [
-      {
-       "time": "13:20",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 8",
-       "booking": "https://tickets.cinema-city.pl/api/order/1903936?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "16:20",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 8",
-       "booking": "https://tickets.cinema-city.pl/api/order/1903941?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "12:10",
@@ -13036,16 +11729,6 @@
    ],
    "showings": {
     "1069": {
-     "2027-01-01": [
-      {
-       "time": "13:00",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 4",
-       "booking": "https://tickets.cinema-city.pl/api/order/1898294?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "10:10",
@@ -13116,16 +11799,6 @@
      ]
     },
     "1075": {
-     "2027-01-01": [
-      {
-       "time": "14:40",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 7",
-       "booking": "https://tickets.cinema-city.pl/api/order/1901722?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "14:40",
@@ -13196,16 +11869,6 @@
      ]
     },
     "1079": {
-     "2027-01-01": [
-      {
-       "time": "13:20",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 10",
-       "booking": "https://tickets.cinema-city.pl/api/order/1901482?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "11:50",
@@ -13268,16 +11931,6 @@
      ]
     },
     "1089": {
-     "2027-01-01": [
-      {
-       "time": "13:00",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 7",
-       "booking": "https://tickets.cinema-city.pl/api/order/1903529?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "13:00",
@@ -13570,32 +12223,6 @@
    ],
    "showings": {
     "1065": {
-     "2027-01-01": [
-      {
-       "time": "13:00",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 8",
-       "booking": "https://tickets.cinema-city.pl/api/order/1900512?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "14:00",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 11",
-       "booking": "https://tickets.cinema-city.pl/api/order/1902194?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "19:40",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 11",
-       "booking": "https://tickets.cinema-city.pl/api/order/1902223?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "12:20",
@@ -13754,24 +12381,6 @@
      ]
     },
     "1069": {
-     "2027-01-01": [
-      {
-       "time": "17:50",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 5",
-       "booking": "https://tickets.cinema-city.pl/api/order/1899230?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "20:50",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 5",
-       "booking": "https://tickets.cinema-city.pl/api/order/1899233?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "18:00",
@@ -13882,16 +12491,6 @@
      ]
     },
     "1075": {
-     "2027-01-01": [
-      {
-       "time": "20:30",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 4",
-       "booking": "https://tickets.cinema-city.pl/api/order/1898298?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "19:40",
@@ -13954,24 +12553,6 @@
      ]
     },
     "1079": {
-     "2027-01-01": [
-      {
-       "time": "16:00",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 1",
-       "booking": "https://tickets.cinema-city.pl/api/order/1896307?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "19:00",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 1",
-       "booking": "https://tickets.cinema-city.pl/api/order/1896315?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "16:00",
@@ -14082,16 +12663,6 @@
      ]
     },
     "1089": {
-     "2027-01-01": [
-      {
-       "time": "20:00",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 7",
-       "booking": "https://tickets.cinema-city.pl/api/order/1903812?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "20:10",
@@ -14342,40 +12913,6 @@
    ],
    "showings": {
     "1065": {
-     "2027-01-01": [
-      {
-       "time": "15:20",
-       "formats": [],
-       "lang": null,
-       "auditorium": "Sala 12",
-       "booking": "https://tickets.cinema-city.pl/api/order/1902465?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "17:40",
-       "formats": [],
-       "lang": null,
-       "auditorium": "Sala 12",
-       "booking": "https://tickets.cinema-city.pl/api/order/1902498?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "20:00",
-       "formats": [],
-       "lang": null,
-       "auditorium": "Sala 12",
-       "booking": "https://tickets.cinema-city.pl/api/order/1902500?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "22:20",
-       "formats": [],
-       "lang": null,
-       "auditorium": "Sala 12",
-       "booking": "https://tickets.cinema-city.pl/api/order/1902504?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "15:20",
@@ -14582,32 +13119,6 @@
      ]
     },
     "1069": {
-     "2027-01-01": [
-      {
-       "time": "17:40",
-       "formats": [],
-       "lang": null,
-       "auditorium": "Sala 10",
-       "booking": "https://tickets.cinema-city.pl/api/order/1903951?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "20:00",
-       "formats": [],
-       "lang": null,
-       "auditorium": "Sala 10",
-       "booking": "https://tickets.cinema-city.pl/api/order/1903962?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "22:20",
-       "formats": [],
-       "lang": null,
-       "auditorium": "Sala 10",
-       "booking": "https://tickets.cinema-city.pl/api/order/1903971?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "17:20",
@@ -14790,32 +13301,6 @@
      ]
     },
     "1075": {
-     "2027-01-01": [
-      {
-       "time": "17:10",
-       "formats": [],
-       "lang": null,
-       "auditorium": "Sala 7",
-       "booking": "https://tickets.cinema-city.pl/api/order/1901741?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "19:30",
-       "formats": [],
-       "lang": null,
-       "auditorium": "Sala 7",
-       "booking": "https://tickets.cinema-city.pl/api/order/1901745?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "21:50",
-       "formats": [],
-       "lang": null,
-       "auditorium": "Sala 7",
-       "booking": "https://tickets.cinema-city.pl/api/order/1901746?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "17:10",
@@ -14974,40 +13459,6 @@
      ]
     },
     "1079": {
-     "2027-01-01": [
-      {
-       "time": "14:30",
-       "formats": [],
-       "lang": null,
-       "auditorium": "Sala 11",
-       "booking": "https://tickets.cinema-city.pl/api/order/1901910?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "16:45",
-       "formats": [],
-       "lang": null,
-       "auditorium": "Sala 11",
-       "booking": "https://tickets.cinema-city.pl/api/order/1901917?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "19:00",
-       "formats": [],
-       "lang": null,
-       "auditorium": "Sala 11",
-       "booking": "https://tickets.cinema-city.pl/api/order/1901811?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "21:20",
-       "formats": [],
-       "lang": null,
-       "auditorium": "Sala 11",
-       "booking": "https://tickets.cinema-city.pl/api/order/1901815?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "14:20",
@@ -15214,32 +13665,6 @@
      ]
     },
     "1089": {
-     "2027-01-01": [
-      {
-       "time": "15:20",
-       "formats": [],
-       "lang": null,
-       "auditorium": "Sala 7",
-       "booking": "https://tickets.cinema-city.pl/api/order/1903690?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "17:40",
-       "formats": [],
-       "lang": null,
-       "auditorium": "Sala 7",
-       "booking": "https://tickets.cinema-city.pl/api/order/1903717?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "21:00",
-       "formats": [],
-       "lang": null,
-       "auditorium": "Sala 6",
-       "booking": "https://tickets.cinema-city.pl/api/order/1902891?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "15:30",
@@ -15435,21 +13860,10 @@
     "family"
    ],
    "formats": [
-    "2d",
-    "laser-barco"
+    "2d"
    ],
    "showings": {
     "1065": {
-     "2027-01-01": [
-      {
-       "time": "15:50",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 8",
-       "booking": "https://tickets.cinema-city.pl/api/order/1900467?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "10:30",
@@ -15542,16 +13956,6 @@
      ]
     },
     "1069": {
-     "2027-01-01": [
-      {
-       "time": "13:10",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 7",
-       "booking": "https://tickets.cinema-city.pl/api/order/1902258?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "10:00",
@@ -15644,16 +14048,6 @@
      ]
     },
     "1075": {
-     "2027-01-01": [
-      {
-       "time": "13:10",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 2",
-       "booking": "https://tickets.cinema-city.pl/api/order/1895824?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "10:20",
@@ -15730,26 +14124,6 @@
      ]
     },
     "1079": {
-     "2027-01-01": [
-      {
-       "time": "13:20",
-       "formats": [
-        "laser-barco"
-       ],
-       "lang": "dubbed",
-       "auditorium": "Sala 5",
-       "booking": "https://tickets.cinema-city.pl/api/order/1898429?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "16:20",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 3",
-       "booking": "https://tickets.cinema-city.pl/api/order/1896833?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "10:50",
@@ -15842,16 +14216,6 @@
      ]
     },
     "1089": {
-     "2027-01-01": [
-      {
-       "time": "13:40",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 6",
-       "booking": "https://tickets.cinema-city.pl/api/order/1902729?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "10:50",
@@ -15930,16 +14294,6 @@
    ],
    "showings": {
     "1075": {
-     "2027-01-01": [
-      {
-       "time": "22:00",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 3",
-       "booking": "https://tickets.cinema-city.pl/api/order/1897615?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "22:00",
@@ -16042,40 +14396,6 @@
    ],
    "showings": {
     "1065": {
-     "2027-01-01": [
-      {
-       "time": "13:40",
-       "formats": [],
-       "lang": null,
-       "auditorium": "Sala 13",
-       "booking": "https://tickets.cinema-city.pl/api/order/1902752?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "16:20",
-       "formats": [],
-       "lang": null,
-       "auditorium": "Sala 13",
-       "booking": "https://tickets.cinema-city.pl/api/order/1902774?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "19:00",
-       "formats": [],
-       "lang": null,
-       "auditorium": "Sala 13",
-       "booking": "https://tickets.cinema-city.pl/api/order/1902780?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "21:40",
-       "formats": [],
-       "lang": null,
-       "auditorium": "Sala 13",
-       "booking": "https://tickets.cinema-city.pl/api/order/1902786?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "13:40",
@@ -16282,24 +14602,6 @@
      ]
     },
     "1069": {
-     "2027-01-01": [
-      {
-       "time": "15:20",
-       "formats": [],
-       "lang": null,
-       "auditorium": "Sala 4",
-       "booking": "https://tickets.cinema-city.pl/api/order/1898326?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "20:30",
-       "formats": [],
-       "lang": null,
-       "auditorium": "Sala 4",
-       "booking": "https://tickets.cinema-city.pl/api/order/1898337?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "18:10",
@@ -16418,24 +14720,6 @@
      ]
     },
     "1075": {
-     "2027-01-01": [
-      {
-       "time": "18:00",
-       "formats": [],
-       "lang": null,
-       "auditorium": "Sala 2",
-       "booking": "https://tickets.cinema-city.pl/api/order/1895916?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "20:50",
-       "formats": [],
-       "lang": null,
-       "auditorium": "Sala 2",
-       "booking": "https://tickets.cinema-city.pl/api/order/1895920?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "18:00",
@@ -16546,32 +14830,6 @@
      ]
     },
     "1079": {
-     "2027-01-01": [
-      {
-       "time": "15:40",
-       "formats": [],
-       "lang": null,
-       "auditorium": "Sala 10",
-       "booking": "https://tickets.cinema-city.pl/api/order/1901361?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "18:20",
-       "formats": [],
-       "lang": null,
-       "auditorium": "Sala 10",
-       "booking": "https://tickets.cinema-city.pl/api/order/1901368?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "21:00",
-       "formats": [],
-       "lang": null,
-       "auditorium": "Sala 10",
-       "booking": "https://tickets.cinema-city.pl/api/order/1901372?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "13:00",
@@ -16778,24 +15036,6 @@
      ]
     },
     "1089": {
-     "2027-01-01": [
-      {
-       "time": "15:45",
-       "formats": [],
-       "lang": null,
-       "auditorium": "Sala 6",
-       "booking": "https://tickets.cinema-city.pl/api/order/1902750?lang=pl",
-       "soldOut": false
-      },
-      {
-       "time": "20:40",
-       "formats": [],
-       "lang": null,
-       "auditorium": "Sala 3",
-       "booking": "https://tickets.cinema-city.pl/api/order/1900097?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "16:40",
@@ -17099,16 +15339,6 @@
    ],
    "showings": {
     "1065": {
-     "2027-01-01": [
-      {
-       "time": "13:20",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 4",
-       "booking": "https://tickets.cinema-city.pl/api/order/1897076?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "10:00",
@@ -17171,16 +15401,6 @@
      ]
     },
     "1069": {
-     "2027-01-01": [
-      {
-       "time": "13:30",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 9",
-       "booking": "https://tickets.cinema-city.pl/api/order/1903396?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "11:00",
@@ -17275,16 +15495,6 @@
      ]
     },
     "1075": {
-     "2027-01-01": [
-      {
-       "time": "13:10",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 7",
-       "booking": "https://tickets.cinema-city.pl/api/order/1901681?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "10:40",
@@ -17347,16 +15557,6 @@
      ]
     },
     "1079": {
-     "2027-01-01": [
-      {
-       "time": "13:30",
-       "formats": [],
-       "lang": "dubbed",
-       "auditorium": "Sala 8",
-       "booking": "https://tickets.cinema-city.pl/api/order/1900465?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "10:00",
@@ -17523,16 +15723,6 @@
    ],
    "showings": {
     "1065": {
-     "2027-01-01": [
-      {
-       "time": "18:30",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 9",
-       "booking": "https://tickets.cinema-city.pl/api/order/1873123?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "18:30",
@@ -17679,16 +15869,6 @@
      ]
     },
     "1069": {
-     "2027-01-01": [
-      {
-       "time": "18:30",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 6",
-       "booking": "https://tickets.cinema-city.pl/api/order/1873535?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "18:30",
@@ -17835,16 +16015,6 @@
      ]
     },
     "1075": {
-     "2027-01-01": [
-      {
-       "time": "18:30",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 6",
-       "booking": "https://tickets.cinema-city.pl/api/order/1873585?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "18:30",
@@ -17955,16 +16125,6 @@
      ]
     },
     "1079": {
-     "2027-01-01": [
-      {
-       "time": "18:00",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 7",
-       "booking": "https://tickets.cinema-city.pl/api/order/1873128?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "18:00",
@@ -18111,16 +16271,6 @@
      ]
     },
     "1089": {
-     "2027-01-01": [
-      {
-       "time": "18:00",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 3",
-       "booking": "https://tickets.cinema-city.pl/api/order/1873233?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "18:00",
@@ -18278,16 +16428,6 @@
    ],
    "showings": {
     "1065": {
-     "2027-01-01": [
-      {
-       "time": "13:00",
-       "formats": [],
-       "lang": "subbed",
-       "auditorium": "Sala 12",
-       "booking": "https://tickets.cinema-city.pl/api/order/1902626?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "11:10",
@@ -18392,16 +16532,6 @@
    ],
    "showings": {
     "1065": {
-     "2027-01-01": [
-      {
-       "time": "18:10",
-       "formats": [],
-       "lang": null,
-       "auditorium": "Sala 10",
-       "booking": "https://tickets.cinema-city.pl/api/order/1901733?lang=pl",
-       "soldOut": false
-      }
-     ],
      "2027-01-02": [
       {
        "time": "18:10",
